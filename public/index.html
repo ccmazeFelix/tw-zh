@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>簡繁台灣用語轉換工具 — TXT / EPUB 離線轉換</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="brand">
+        <div class="brand-badge">繁</div>
+        <div>
+          <h1>簡繁台灣用語轉換工具</h1>
+          <p class="subtitle">本機離線處理 · OpenCC 台灣正體與慣用語 · 完整支援 <code>.txt</code> 與 <code>.epub</code></p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <div class="status-pill" id="serverStatus">本機離線模式</div>
+        <button type="button" class="btn btn-outline btn-sm btn-shutdown" id="shutdownBtn" title="停止背景伺服器並結束程式">
+          關閉程式
+        </button>
+      </div>
+    </header>
+
+    <nav class="tab-nav" role="tablist" aria-label="功能切換">
+      <button class="tab-btn active" data-tab="files" role="tab" aria-selected="true">
+        檔案轉換（TXT / EPUB）
+      </button>
+      <button class="tab-btn" data-tab="text" role="tab" aria-selected="false">
+        文字即時試轉
+      </button>
+      <button class="tab-btn" data-tab="glossary" role="tab" aria-selected="false">
+        台灣用語詞庫管理
+      </button>
+    </nav>
+
+    <main>
+      <!-- 分頁 1：檔案轉換 -->
+      <section class="tab-panel active" id="tab-files" role="tabpanel">
+        <div class="grid-two">
+          <div class="card">
+            <h2 class="card-title">1. 選擇或拖曳檔案</h2>
+            <div class="dropzone" id="dropzone" tabindex="0" role="button" aria-label="點擊或拖曳 TXT 與 EPUB 檔案到此處">
+              <div class="dropzone-icon">📄 📚</div>
+              <p class="dropzone-title">將 <strong>.txt</strong> 或 <strong>.epub</strong> 檔案拖曳到此處</p>
+              <p class="dropzone-hint">或點擊此區域瀏覽電腦檔案（支援多檔批次轉換，單檔最大 150 MB）</p>
+              <input type="file" id="fileInput" accept=".txt,.epub" multiple hidden />
+            </div>
+
+            <div class="file-queue-header" id="queueHeader" hidden>
+              <span>已選取 <strong id="queueCount">0</strong> 個檔案</span>
+              <button type="button" class="btn btn-text" id="clearQueueBtn">清空清單</button>
+            </div>
+            <ul class="file-queue" id="fileQueue"></ul>
+          </div>
+
+          <div class="card">
+            <h2 class="card-title">2. 轉換選項設定</h2>
+            <div class="options-list">
+              <label class="option-item">
+                <input type="checkbox" id="optTaiwanPhrases" checked />
+                <span>
+                  <strong>轉換為台灣慣用語（OpenCC s2twp）</strong>
+                  <small>例如：軟件→軟體、內存→記憶體、服務器→伺服器、視頻→影片、滑鼠／硬碟等</small>
+                </span>
+              </label>
+
+              <label class="option-item">
+                <input type="checkbox" id="optBuiltinGlossary" checked />
+                <span>
+                  <strong>套用內建精選補充詞彙表</strong>
+                  <small>補充常見數位與生活詞彙（如：充電寶→行動電源、點讚→按讚、外賣→外送、番茄、馬鈴薯等）</small>
+                </span>
+              </label>
+
+              <label class="option-item">
+                <input type="checkbox" id="optCustomGlossary" checked />
+                <span>
+                  <strong>套用自訂詞彙表與保護詞</strong>
+                  <small>套用您在「台灣用語詞庫管理」分頁設定的自訂替換與不轉換名單</small>
+                </span>
+              </label>
+
+              <label class="option-item">
+                <input type="checkbox" id="optConvertQuotes" checked />
+                <span>
+                  <strong>中文引號台灣化（“”‘’ → 「」『』）</strong>
+                  <small>自動改為台灣閱讀慣用直角引號，並保護英文縮寫撇號（如 don’t）</small>
+                </span>
+              </label>
+
+              <label class="option-item">
+                <input type="checkbox" id="optConvertFilename" checked />
+                <span>
+                  <strong>檔名同步轉換為繁體中文</strong>
+                  <small>自動轉換下載檔名，並加上下方設定的後綴避免覆蓋原檔</small>
+                </span>
+              </label>
+
+              <label class="option-item">
+                <input type="checkbox" id="optAddBom" />
+                <span>
+                  <strong>TXT 輸出加掛 UTF-8 BOM</strong>
+                  <small>若需以舊版 Windows 記事本開啟可勾選；一般編輯器維持不勾選即可</small>
+                </span>
+              </label>
+
+              <div class="inline-field">
+                <label for="optSuffix">輸出檔名後綴：</label>
+                <input type="text" id="optSuffix" value="_繁中" placeholder="留空表示不加後綴" />
+              </div>
+            </div>
+
+            <div class="actions-bar">
+              <button type="button" class="btn btn-primary btn-lg" id="convertFilesBtn" disabled>
+                開始轉換檔案
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card results-card" id="resultsCard" hidden>
+          <div class="results-header">
+            <div>
+              <h2 class="card-title">3. 轉換結果報告</h2>
+              <p class="results-summary" id="resultsSummary"></p>
+            </div>
+            <button type="button" class="btn btn-secondary" id="downloadZipBtn" hidden>
+              全部打包下載 (.zip)
+            </button>
+          </div>
+          <div id="resultsList" class="results-list"></div>
+        </div>
+      </section>
+
+      <!-- 分頁 2：文字即時試轉 -->
+      <section class="tab-panel" id="tab-text" role="tabpanel">
+        <div class="card">
+          <div class="toolbar">
+            <div class="toolbar-left">
+              <h2 class="card-title" style="margin:0;">文字即時試轉（套用與檔案轉換相同選項）</h2>
+            </div>
+            <div class="toolbar-right">
+              <button type="button" class="btn btn-outline" id="loadSampleBtn">載入簡體範例</button>
+              <button type="button" class="btn btn-outline" id="clearTextBtn">清除</button>
+              <button type="button" class="btn btn-primary" id="convertTextNowBtn">立即轉換</button>
+            </div>
+          </div>
+
+          <div class="text-compare-grid">
+            <div class="text-pane">
+              <div class="pane-header">
+                <span>簡體來源文字</span>
+                <span class="meta-badge" id="srcCharCount">0 字</span>
+              </div>
+              <textarea id="sourceText" placeholder="請貼上或輸入簡體中文段落..."></textarea>
+            </div>
+
+            <div class="text-pane">
+              <div class="pane-header">
+                <span>繁體台灣用語結果</span>
+                <div class="pane-actions">
+                  <span class="meta-badge" id="dstStatBadge">等待輸入</span>
+                  <button type="button" class="btn btn-sm btn-secondary" id="copyResultBtn">複製結果</button>
+                </div>
+              </div>
+              <textarea id="targetText" readonly placeholder="轉換結果將即時顯示於此..."></textarea>
+            </div>
+          </div>
+
+          <div class="hits-box" id="textHitsBox" hidden>
+            <div class="hits-title">本次命中的補充／自訂台灣用語替換：</div>
+            <div class="hits-tags" id="textHitsTags"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 分頁 3：台灣用語詞庫管理 -->
+      <section class="tab-panel" id="tab-glossary" role="tabpanel">
+        <div class="card">
+          <div class="toolbar">
+            <div>
+              <h2 class="card-title" style="margin:0;">自訂詞彙表與保護詞管理</h2>
+              <p class="muted-text">設定儲存在本機 <code>custom-glossary.json</code>，檔案轉換、文字試轉與 CLI 皆會共同套用。</p>
+            </div>
+            <div class="toolbar-right">
+              <button type="button" class="btn btn-outline" id="exportGlossaryBtn">匯出 JSON</button>
+              <label class="btn btn-outline" style="cursor:pointer;">
+                匯入 JSON
+                <input type="file" id="importGlossaryInput" accept=".json" hidden />
+              </label>
+            </div>
+          </div>
+
+          <div class="grid-two" style="margin-top: 16px;">
+            <!-- 個人自訂替換 -->
+            <div class="subcard">
+              <h3>個人自訂替換規則（最高優先）</h3>
+              <p class="muted-text">來源詞輸入簡體或繁體皆可，系統會自動匹配並優先替換為您的目標詞。</p>
+              <form class="add-rule-form" id="addRuleForm">
+                <input type="text" id="newRuleFrom" placeholder="來源詞（例：充电宝）" required />
+                <span class="arrow">→</span>
+                <input type="text" id="newRuleTo" placeholder="目標詞（例：行動電源）" required />
+                <input type="text" id="newRuleNote" placeholder="備註（選填）" />
+                <button type="submit" class="btn btn-primary btn-sm">新增</button>
+              </form>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>來源詞</th>
+                      <th>台灣目標詞</th>
+                      <th>備註</th>
+                      <th style="width:72px;">操作</th>
+                    </tr>
+                  </thead>
+                  <tbody id="customRulesBody"></tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- 保護詞清單 -->
+            <div class="subcard">
+              <h3>保護詞清單（保持原樣不轉換）</h3>
+              <p class="muted-text">適合放人名、角色名、專有名詞或程式術語，轉換時將完整保留原字樣。</p>
+              <form class="add-protect-form" id="addProtectForm">
+                <input type="text" id="newProtectedWord" placeholder="輸入要保護的詞彙（例：皇后大道）" required />
+                <button type="submit" class="btn btn-primary btn-sm">加入保護</button>
+              </form>
+              <div class="chip-list" id="protectedWordsList"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top: 18px;">
+          <div class="toolbar">
+            <div>
+              <h2 class="card-title" style="margin:0;">內建完整台灣用語詞彙表（<span id="builtinCount">0</span> 條）</h2>
+              <p class="muted-text">整合 OpenCC 最新詞庫、維基百科台灣用語與專業分類詞庫；若某詞不適合您的書籍題材，可取消勾選停用。</p>
+            </div>
+            <div class="toolbar-right">
+              <select id="builtinCategoryFilter" class="search-input" style="width:180px;">
+                <option value="">全部分類</option>
+              </select>
+              <input type="search" id="builtinSearch" class="search-input" placeholder="搜尋來源詞、目標詞或分類..." />
+            </div>
+          </div>
+          <div class="table-wrap builtin-table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th style="width:66px;">啟用</th>
+                  <th>分類</th>
+                  <th>來源詞</th>
+                  <th>台灣用語</th>
+                </tr>
+              </thead>
+              <tbody id="builtinGlossaryBody"></tbody>
+            </table>
+          </div>
+          <div id="builtinMoreBar" style="margin-top:10px;text-align:center;" hidden>
+            <button type="button" class="btn btn-outline btn-sm" id="builtinLoadMoreBtn">顯示更多詞條</button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
