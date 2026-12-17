@@ -21,6 +21,11 @@
   box-sizing: border-box;
 }
 
+/* 確保 HTML hidden 屬性不會被 flex / inline-flex 等樣式覆蓋 */
+[hidden] {
+  display: none !important;
+}
+
 body {
   margin: 0;
   font-family: "Microsoft JhengHei", "PingFang TC", "Noto Sans TC", system-ui, -apple-system, sans-serif;
