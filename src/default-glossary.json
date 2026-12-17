@@ -1,0 +1,9437 @@
+{
+  "description": "內建完整台灣用語擴充詞彙表（整合精選常用詞、OpenCC 官方最新 TWPhrases、MediaWiki 維基百科 ZH_TO_TW 與 zhtw 開源分類詞庫，已清洗過濾易誤傷詞條）",
+  "sources": [
+    "OpenCC TWPhrases.txt (Apache-2.0)",
+    "MediaWiki ZhConversion.php ZH_TO_TW (GPL-2.0+)",
+    "rajatim/zhtw 分類詞庫 (MIT)",
+    "本工具人工精選與防誤傷校對"
+  ],
+  "updatedAt": "2026-12-13",
+  "entries": [
+    {
+      "from": "充电宝",
+      "to": "行動電源",
+      "category": "科技與數位"
+    },
+    {
+      "from": "U盘",
+      "to": "隨身碟",
+      "category": "科技與數位"
+    },
+    {
+      "from": "优盘",
+      "to": "隨身碟",
+      "category": "科技與數位"
+    },
+    {
+      "from": "移动硬盘",
+      "to": "外接硬碟",
+      "category": "科技與數位"
+    },
+    {
+      "from": "固态硬盘",
+      "to": "固態硬碟",
+      "category": "科技與數位"
+    },
+    {
+      "from": "笔记本电脑",
+      "to": "筆記型電腦",
+      "category": "科技與數位"
+    },
+    {
+      "from": "這檯",
+      "to": "這台",
+      "category": "生活與日常"
+    },
+    {
+      "from": "那檯",
+      "to": "那台",
+      "category": "生活與日常"
+    },
+    {
+      "from": "一檯",
+      "to": "一台",
+      "category": "生活與日常"
+    },
+    {
+      "from": "台式电脑",
+      "to": "桌上型電腦",
+      "category": "科技與數位"
+    },
+    {
+      "from": "台式机",
+      "to": "桌機",
+      "category": "科技與數位"
+    },
+    {
+      "from": "显卡",
+      "to": "顯示卡",
+      "category": "科技與數位"
+    },
+    {
+      "from": "声卡",
+      "to": "音效卡",
+      "category": "科技與數位"
+    },
+    {
+      "from": "网卡",
+      "to": "網路卡",
+      "category": "科技與數位"
+    },
+    {
+      "from": "主板",
+      "to": "主機板",
+      "category": "科技與數位"
+    },
+    {
+      "from": "内存条",
+      "to": "記憶體",
+      "category": "科技與數位"
+    },
+    {
+      "from": "数据线",
+      "to": "傳輸線",
+      "category": "科技與數位"
+    },
+    {
+      "from": "宽带",
+      "to": "寬頻",
+      "category": "科技與數位"
+    },
+    {
+      "from": "流量包",
+      "to": "行動上網流量包",
+      "category": "科技與數位"
+    },
+    {
+      "from": "智能手机",
+      "to": "智慧型手機",
+      "category": "科技與數位"
+    },
+    {
+      "from": "全面屏",
+      "to": "全螢幕",
+      "category": "科技與數位"
+    },
+    {
+      "from": "截屏",
+      "to": "截圖",
+      "category": "科技與數位"
+    },
+    {
+      "from": "录屏",
+      "to": "螢幕錄影",
+      "category": "科技與數位"
+    },
+    {
+      "from": "投屏",
+      "to": "螢幕投放",
+      "category": "科技與數位"
+    },
+    {
+      "from": "高清",
+      "to": "高畫質",
+      "category": "科技與數位"
+    },
+    {
+      "from": "超高清",
+      "to": "超高畫質",
+      "category": "科技與數位"
+    },
+    {
+      "from": "二维码",
+      "to": "QR Code",
+      "category": "科技與數位"
+    },
+    {
+      "from": "扫码",
+      "to": "掃描條碼",
+      "category": "科技與數位"
+    },
+    {
+      "from": "人工智能",
+      "to": "人工智慧",
+      "category": "科技與數位"
+    },
+    {
+      "from": "大模型",
+      "to": "大型語言模型",
+      "category": "科技與數位"
+    },
+    {
+      "from": "云计算",
+      "to": "雲端運算",
+      "category": "科技與數位"
+    },
+    {
+      "from": "云存储",
+      "to": "雲端儲存",
+      "category": "科技與數位"
+    },
+    {
+      "from": "网盘",
+      "to": "雲端硬碟",
+      "category": "科技與數位"
+    },
+    {
+      "from": "代码库",
+      "to": "程式碼庫",
+      "category": "科技與數位"
+    },
+    {
+      "from": "源代码",
+      "to": "原始碼",
+      "category": "科技與數位"
+    },
+    {
+      "from": "命令行",
+      "to": "命令列",
+      "category": "科技與數位"
+    },
+    {
+      "from": "环境变量",
+      "to": "環境變數",
+      "category": "科技與數位"
+    },
+    {
+      "from": "正则表达式",
+      "to": "正規表示式",
+      "category": "科技與數位"
+    },
+    {
+      "from": "缓存",
+      "to": "快取",
+      "category": "科技與數位"
+    },
+    {
+      "from": "插件",
+      "to": "外掛",
+      "category": "科技與數位"
+    },
+    {
+      "from": "卸载",
+      "to": "解除安裝",
+      "category": "科技與數位"
+    },
+    {
+      "from": "重装系统",
+      "to": "重灌系統",
+      "category": "科技與數位"
+    },
+    {
+      "from": "死机",
+      "to": "當機",
+      "category": "科技與數位"
+    },
+    {
+      "from": "兼容性",
+      "to": "相容性",
+      "category": "科技與數位"
+    },
+    {
+      "from": "交互设计",
+      "to": "互動設計",
+      "category": "科技與數位"
+    },
+    {
+      "from": "用户体验",
+      "to": "使用者體驗",
+      "category": "科技與數位"
+    },
+    {
+      "from": "博主",
+      "to": "部落客",
+      "category": "網路與社群"
+    },
+    {
+      "from": "博客",
+      "to": "部落格",
+      "category": "網路與社群"
+    },
+    {
+      "from": "点赞",
+      "to": "按讚",
+      "category": "網路與社群"
+    },
+    {
+      "from": "评论区",
+      "to": "留言區",
+      "category": "網路與社群"
+    },
+    {
+      "from": "私信",
+      "to": "私訊",
+      "category": "網路與社群"
+    },
+    {
+      "from": "发帖",
+      "to": "發文",
+      "category": "網路與社群"
+    },
+    {
+      "from": "回帖",
+      "to": "回文",
+      "category": "網路與社群"
+    },
+    {
+      "from": "拉黑",
+      "to": "封鎖",
+      "category": "網路與社群"
+    },
+    {
+      "from": "互粉",
+      "to": "互相關注",
+      "category": "網路與社群"
+    },
+    {
+      "from": "掉粉",
+      "to": "掉追蹤",
+      "category": "網路與社群"
+    },
+    {
+      "from": "涨粉",
+      "to": "增加粉絲",
+      "category": "網路與社群"
+    },
+    {
+      "from": "短视频",
+      "to": "短影音",
+      "category": "網路與社群"
+    },
+    {
+      "from": "充值",
+      "to": "儲值",
+      "category": "網路與社群"
+    },
+    {
+      "from": "氪金",
+      "to": "課金",
+      "category": "網路與社群"
+    },
+    {
+      "from": "包邮",
+      "to": "免運費",
+      "category": "網路與社群"
+    },
+    {
+      "from": "外卖",
+      "to": "外送",
+      "category": "生活與日常"
+    },
+    {
+      "from": "点外卖",
+      "to": "叫外送",
+      "category": "生活與日常"
+    },
+    {
+      "from": "出租车",
+      "to": "計程車",
+      "category": "生活與日常"
+    },
+    {
+      "from": "打车",
+      "to": "叫計程車",
+      "category": "生活與日常"
+    },
+    {
+      "from": "网约车",
+      "to": "叫車服務",
+      "category": "生活與日常"
+    },
+    {
+      "from": "地铁站",
+      "to": "捷運站",
+      "category": "生活與日常"
+    },
+    {
+      "from": "公交车",
+      "to": "公車",
+      "category": "生活與日常"
+    },
+    {
+      "from": "自行车",
+      "to": "腳踏車",
+      "category": "生活與日常"
+    },
+    {
+      "from": "摩托车",
+      "to": "機車",
+      "category": "生活與日常"
+    },
+    {
+      "from": "卫生间",
+      "to": "洗手間",
+      "category": "生活與日常"
+    },
+    {
+      "from": "塑料袋",
+      "to": "塑膠袋",
+      "category": "生活與日常"
+    },
+    {
+      "from": "一次性筷子",
+      "to": "免洗筷",
+      "category": "生活與日常"
+    },
+    {
+      "from": "创可贴",
+      "to": "OK繃",
+      "category": "生活與日常"
+    },
+    {
+      "from": "方便面",
+      "to": "泡麵",
+      "category": "生活與日常"
+    },
+    {
+      "from": "西红柿",
+      "to": "番茄",
+      "category": "生活與日常"
+    },
+    {
+      "from": "土豆",
+      "to": "馬鈴薯",
+      "category": "生活與日常"
+    },
+    {
+      "from": "菠萝",
+      "to": "鳳梨",
+      "category": "生活與日常"
+    },
+    {
+      "from": "猕猴桃",
+      "to": "奇異果",
+      "category": "生活與日常"
+    },
+    {
+      "from": "车厘子",
+      "to": "櫻桃",
+      "category": "生活與日常"
+    },
+    {
+      "from": "酸奶",
+      "to": "優格",
+      "category": "生活與日常"
+    },
+    {
+      "from": "冰激凌",
+      "to": "冰淇淋",
+      "category": "生活與日常"
+    },
+    {
+      "from": "洗发水",
+      "to": "洗髮精",
+      "category": "生活與日常"
+    },
+    {
+      "from": "沐浴露",
+      "to": "沐浴乳",
+      "category": "生活與日常"
+    },
+    {
+      "from": "防晒霜",
+      "to": "防曬乳",
+      "category": "生活與日常"
+    },
+    {
+      "from": "空调",
+      "to": "冷氣",
+      "category": "生活與日常"
+    },
+    {
+      "from": "物业费",
+      "to": "管理費",
+      "category": "生活與日常"
+    },
+    {
+      "from": "身份证",
+      "to": "身分證",
+      "category": "生活與日常"
+    },
+    {
+      "from": "性价比",
+      "to": "CP值",
+      "category": "商務與職場"
+    },
+    {
+      "from": "项目经理",
+      "to": "專案經理",
+      "category": "商務與職場"
+    },
+    {
+      "from": "高质量",
+      "to": "高品質",
+      "category": "商務與職場"
+    },
+    {
+      "from": "质量保证",
+      "to": "品質保證",
+      "category": "商務與職場"
+    },
+    {
+      "from": "发工资",
+      "to": "發薪水",
+      "category": "商務與職場"
+    },
+    {
+      "from": "年终奖",
+      "to": "年終獎金",
+      "category": "商務與職場"
+    },
+    {
+      "from": "简历",
+      "to": "履歷",
+      "category": "商務與職場"
+    },
+    {
+      "from": "幻灯片",
+      "to": "簡報投影片",
+      "category": "商務與職場"
+    },
+    {
+      "from": "剧透",
+      "to": "爆雷",
+      "category": "影音與閱讀"
+    },
+    {
+      "from": "B超",
+      "to": "超音波",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "PN結",
+      "to": "PN接面",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "SQL注入",
+      "to": "SQL隱碼攻擊",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "SQL注入攻擊",
+      "to": "SQL隱碼攻擊",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "丁丁當",
+      "to": "叮叮噹",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "丁丁當當",
+      "to": "叮叮噹噹",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "丁型肝炎",
+      "to": "D型肝炎",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "丁當",
+      "to": "叮噹",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "丁肝",
+      "to": "D肝",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "三極管",
+      "to": "三極體",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "下拉列表",
+      "to": "下拉式清單",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "丙型肝炎",
+      "to": "C型肝炎",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "丙氨酸",
+      "to": "丙胺酸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "丙肝",
+      "to": "C肝",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "並行計算",
+      "to": "平行計算",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "中間件",
+      "to": "中介軟體",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "串口",
+      "to": "序列埠",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "串行",
+      "to": "序列",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "串行端口",
+      "to": "序列埠",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "丹尼·博伊爾",
+      "to": "丹尼·鮑伊",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "主引導記錄",
+      "to": "主開機記錄",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "主程序",
+      "to": "主程式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "乍得",
+      "to": "查德",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "乙型肝炎",
+      "to": "B型肝炎",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "乙肝",
+      "to": "B肝",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "也門",
+      "to": "葉門",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "二噁英",
+      "to": "戴奧辛",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "二極管",
+      "to": "二極體",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "互聯網",
+      "to": "網際網路",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "互聯網絡",
+      "to": "網際網路",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "交互",
+      "to": "互動",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "交互式",
+      "to": "互動式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "亨德爾",
+      "to": "韓德爾",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "亮氨酸",
+      "to": "白胺酸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "他汀類",
+      "to": "史他汀類",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "仙童半導體",
+      "to": "快捷半導體",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "代碼",
+      "to": "程式碼",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "代碼頁",
+      "to": "內碼表",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "代謝綜合徵",
+      "to": "代謝症候群",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "以太網",
+      "to": "乙太網路",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "以太網絡",
+      "to": "乙太網路",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "以太網路",
+      "to": "乙太網路",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "以太網路由器",
+      "to": "乙太網路路由器",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "任務欄",
+      "to": "工作列",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "任務管理器",
+      "to": "工作管理員",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "仿真",
+      "to": "模擬",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "伊利亞·卡贊",
+      "to": "伊力·卡山",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "伊利諾伊",
+      "to": "伊利諾",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "伊利諾伊州",
+      "to": "伊利諾州",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "伯克希爾-哈撒韋",
+      "to": "波克夏海瑟威",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "伯克希爾-哈撒韋公司",
+      "to": "波克夏海瑟威公司",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "伯克希爾哈撒韋",
+      "to": "波克夏海瑟威",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "伯克希爾哈撒韋公司",
+      "to": "波克夏海瑟威公司",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "伯利茲",
+      "to": "貝里斯",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "位圖",
+      "to": "點陣圖",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "低級",
+      "to": "低階",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "佐治亞",
+      "to": "喬治亞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "佐治亞州",
+      "to": "喬治亞州",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "佛得角",
+      "to": "維德角",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "便攜式",
+      "to": "行動式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "俄克拉何馬",
+      "to": "奧克拉荷馬",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "俄克拉何馬城",
+      "to": "奧克拉荷馬城",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "俄克拉何馬州",
+      "to": "奧克拉荷馬州",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "俄克拉何馬市",
+      "to": "奧克拉荷馬市",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "俄克拉荷馬",
+      "to": "奧克拉荷馬",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "俄克拉荷馬城",
+      "to": "奧克拉荷馬城",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "俄克拉荷馬州",
+      "to": "奧克拉荷馬州",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "俄克拉荷馬市",
+      "to": "奧克拉荷馬市",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "俄勒岡",
+      "to": "奧勒岡",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "俄勒岡州",
+      "to": "奧勒岡州",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "保存",
+      "to": "儲存",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "保羅·哈吉斯",
+      "to": "保羅·海吉斯",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "信噪比",
+      "to": "訊雜比",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "信息",
+      "to": "資訊",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "信息安全",
+      "to": "資訊安全",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "信息技術",
+      "to": "資訊科技",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "信息論",
+      "to": "資訊理論",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "信號",
+      "to": "訊號",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "信道",
+      "to": "通道",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "借記卡",
+      "to": "簽帳金融卡",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "傅里葉",
+      "to": "傅立葉",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "傳感",
+      "to": "感測",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "像素",
+      "to": "畫素",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "僞代碼",
+      "to": "虛擬碼",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "優先級",
+      "to": "優先順序",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "優化",
+      "to": "最佳化",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "元數據",
+      "to": "後設資料",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "元編程",
+      "to": "超程式設計",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "元音",
+      "to": "母音",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "光標",
+      "to": "游標",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "光盤",
+      "to": "光碟",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "光驅",
+      "to": "光碟機",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "克列門蒂",
+      "to": "克萊門第",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "克林特·伊斯特伍德",
+      "to": "克林·伊斯威特",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "克羅地亞",
+      "to": "克羅埃西亞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "克萊門蒂",
+      "to": "克萊門第",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "克里斯托弗·諾蘭",
+      "to": "克里斯多福·諾蘭",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "免提",
+      "to": "擴音",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "內存",
+      "to": "記憶體",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "內核",
+      "to": "核心",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "內置",
+      "to": "內建",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "內聯函數",
+      "to": "行內函數",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "全局",
+      "to": "全域性",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "全角",
+      "to": "全形",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "公元",
+      "to": "西元",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "兼容",
+      "to": "相容",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "冒泡排序",
+      "to": "氣泡排序",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "冰棍",
+      "to": "冰棒",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "凱奇",
+      "to": "凱吉",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "凱文·科斯特納",
+      "to": "凱文·科斯納",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "凱瑟琳·畢格羅",
+      "to": "凱薩琳·畢格羅",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "函數",
+      "to": "函式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "函數式編程",
+      "to": "函數語言程式設計",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "刀片服務器",
+      "to": "刀鋒伺服器",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "分佈式",
+      "to": "分散式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "分區",
+      "to": "分割槽",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "分辨率",
+      "to": "解析度",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "列支敦士登",
+      "to": "列支敦斯登",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "利比里亞",
+      "to": "賴比瑞亞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "利蓋蒂",
+      "to": "利蓋悌",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "刷新",
+      "to": "重新整理",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "刻錄",
+      "to": "燒錄",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "前列腺",
+      "to": "攝護腺",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "前綴",
+      "to": "字首",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "剪切",
+      "to": "剪下",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "剪貼板",
+      "to": "剪貼簿",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "創建",
+      "to": "建立",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "加納",
+      "to": "迦納",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "加蓬",
+      "to": "加彭",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "加載",
+      "to": "載入",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "勃拉姆斯",
+      "to": "布拉姆斯",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "勳伯格",
+      "to": "荀白克",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "北卡羅來納",
+      "to": "北卡羅萊納",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "北卡羅來納州",
+      "to": "北卡羅萊納州",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "北馬里亞納",
+      "to": "北馬利安納",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "北馬里亞納羣島",
+      "to": "北馬利安納群島",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "半角",
+      "to": "半形",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "南卡羅來納",
+      "to": "南卡羅萊納",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "南卡羅來納州",
+      "to": "南卡羅萊納州",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "博凱里尼",
+      "to": "波凱里尼",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "博茨瓦納",
+      "to": "波札那",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "卡塔爾",
+      "to": "卡達",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "危地馬拉",
+      "to": "瓜地馬拉",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "厄瓜多爾",
+      "to": "厄瓜多",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "厄立特里亞",
+      "to": "厄利垂亞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "原代碼",
+      "to": "原始碼",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "參數",
+      "to": "引數",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "參數表",
+      "to": "參數列",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "古爾德",
+      "to": "顧爾德",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "句柄",
+      "to": "控制代碼",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "可執行文件",
+      "to": "執行檔",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "可視化",
+      "to": "視覺化",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "史蒂夫·麥奎因",
+      "to": "史提夫·麥昆",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "吉列爾莫·德爾托羅",
+      "to": "吉勒摩·戴托羅",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "吉布堤",
+      "to": "吉布地",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "呼出",
+      "to": "撥出",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "呼叫轉移",
+      "to": "來電轉接",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "命令式編程",
+      "to": "指令式程式設計",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "命名空間",
+      "to": "名稱空間",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "咖喱",
+      "to": "咖哩",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "哈希",
+      "to": "雜湊",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "哈薩克斯坦",
+      "to": "哈薩克",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "哥斯達黎加",
+      "to": "哥斯大黎加",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "唐氏綜合徵",
+      "to": "唐氏症",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "唐氏綜合症",
+      "to": "唐氏症",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "喬治·克魯尼",
+      "to": "喬治·克隆尼",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "單片機",
+      "to": "微控制器",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "回調",
+      "to": "回撥",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "固件",
+      "to": "韌體",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "圖像",
+      "to": "影像",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "圖庫",
+      "to": "相簿",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "圖標",
+      "to": "圖示",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "圖瓦盧",
+      "to": "吐瓦魯",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "圖雷特綜合徵",
+      "to": "妥瑞氏症",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "土庫曼斯坦",
+      "to": "土庫曼",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "在線",
+      "to": "線上",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "在線社區",
+      "to": "線上社群",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "圭亞那",
+      "to": "蓋亞那",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "地址欄",
+      "to": "位址列",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "坦桑尼亞",
+      "to": "坦尚尼亞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "埃克森美孚",
+      "to": "艾克森美孚",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "埃博拉",
+      "to": "伊波拉",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "埃塞俄比亞",
+      "to": "衣索比亞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "埃爾加",
+      "to": "艾爾加",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "城域網",
+      "to": "都會網路",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "基里巴斯",
+      "to": "吉里巴斯",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "堆棧",
+      "to": "堆疊",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "場效應管",
+      "to": "場效電晶體",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "塑料",
+      "to": "塑膠",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "塔吉克斯坦",
+      "to": "塔吉克",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "塞拉利昂",
+      "to": "獅子山",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "塞浦路斯",
+      "to": "塞普勒斯",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "塞舌爾",
+      "to": "塞席爾",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "壁紙",
+      "to": "桌布",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "外置",
+      "to": "外接",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "外鍵",
+      "to": "外部索引鍵",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "多任務",
+      "to": "多工",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "多動症",
+      "to": "過動症",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "多囊卵巢綜合徵",
+      "to": "多囊性卵巢症候群",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "多尼采蒂",
+      "to": "多尼采第",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "多態",
+      "to": "多型",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "多米尼加",
+      "to": "多明尼加",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "多線程",
+      "to": "多執行緒",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "大衆公司",
+      "to": "福斯汽車",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "大衆汽車",
+      "to": "福斯汽車",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "大衆汽車集團",
+      "to": "福斯汽車集團",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "大衆集團",
+      "to": "福斯集團",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "天冬氨酸",
+      "to": "天冬胺酸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "天冬酰胺",
+      "to": "天冬醯胺",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "天門冬氨酸",
+      "to": "天門冬胺酸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "天門冬酰胺",
+      "to": "天門冬醯胺",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "奔馳",
+      "to": "賓士",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "奧利弗·斯通",
+      "to": "奧利佛·史東",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "奧巴馬",
+      "to": "歐巴馬",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "奧爾夫",
+      "to": "奧福",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "奶酪",
+      "to": "乳酪",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "威廉·弗萊德金",
+      "to": "威廉·佛雷金",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "威斯康星",
+      "to": "威斯康辛",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "威斯康星州",
+      "to": "威斯康辛州",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "子程序",
+      "to": "子程式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "子進程",
+      "to": "子行程",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "孕酮",
+      "to": "黃體素",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "字庫",
+      "to": "字型檔",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "字段",
+      "to": "欄位",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "字符",
+      "to": "字元",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "字符串",
+      "to": "字串",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "字符集",
+      "to": "字元集",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "字節",
+      "to": "位元組",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "字體",
+      "to": "字型",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "存儲",
+      "to": "儲存",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "存盤",
+      "to": "存檔",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "孤獨症",
+      "to": "自閉症",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "守護進程",
+      "to": "常駐程式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "安提瓜和巴布達",
+      "to": "安地卡及巴布達",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "安裝程序",
+      "to": "安裝程式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "宏內核",
+      "to": "單核心",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "宏函數",
+      "to": "巨集函式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "宏命令",
+      "to": "巨集命令",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "宏定義",
+      "to": "巨集定義",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "宏展開",
+      "to": "巨集展開",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "宏指令",
+      "to": "巨集指令",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "宏替換",
+      "to": "巨集替換",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "宏編程",
+      "to": "巨集程式設計",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "宏處理",
+      "to": "巨集處理",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "宏語言",
+      "to": "巨集語言",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "宏調用",
+      "to": "巨集呼叫",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "客戶支持",
+      "to": "客戶支援",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "室顫",
+      "to": "心室顫動",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "寄存器",
+      "to": "暫存器",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "密歇根",
+      "to": "密西根",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "密歇根州",
+      "to": "密西根州",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "密鑰",
+      "to": "金鑰",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "實例",
+      "to": "例項",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "實時",
+      "to": "即時",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "實模式",
+      "to": "真實模式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "審覈",
+      "to": "稽核",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "寫保護",
+      "to": "防寫",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "寫程序",
+      "to": "寫程式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "寶潔",
+      "to": "寶僑",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "寶潔公司",
+      "to": "寶僑公司",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "寶馬集團",
+      "to": "BMW集團",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "尋址",
+      "to": "定址",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "對乙酰氨基酚",
+      "to": "對乙醯胺基酚",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "對話框",
+      "to": "對話方塊",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "對象",
+      "to": "物件",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "導入",
+      "to": "匯入",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "導出",
+      "to": "匯出",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "小程序",
+      "to": "小程式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "尼日利亞",
+      "to": "奈及利亞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "尼日爾",
+      "to": "尼日",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "局域網",
+      "to": "區域網",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "局部",
+      "to": "區域性",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "屏幕",
+      "to": "螢幕",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "岡比亞",
+      "to": "甘比亞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "嵌套",
+      "to": "巢狀",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "巴巴多斯",
+      "to": "巴貝多",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "巴布亞新幾內亞",
+      "to": "巴布亞紐幾內亞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "市場營銷",
+      "to": "市場行銷",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "布列茲",
+      "to": "布萊茲",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "布基納法索",
+      "to": "布吉納法索",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "布拉德·皮特",
+      "to": "布萊德·彼特",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "布爾",
+      "to": "布林",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "布里頓",
+      "to": "布瑞頓",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "布隆迪",
+      "to": "蒲隆地",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "布雷頓",
+      "to": "布列敦",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "布雷頓森林",
+      "to": "布列敦森林",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "布雷頓森林體系",
+      "to": "布列敦森林制度",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "帕勞",
+      "to": "帛琉",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "帕金森病",
+      "to": "帕金森氏症",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "帶寬",
+      "to": "頻寬",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "幾內亞比紹",
+      "to": "幾內亞比索",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "幾率",
+      "to": "機率",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "庫欣綜合徵",
+      "to": "庫欣氏症候群",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "康涅狄格",
+      "to": "康乃狄克",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "康涅狄格州",
+      "to": "康乃狄克州",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "引導程序",
+      "to": "載入程式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "弗吉尼亞",
+      "to": "維吉尼亞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "弗吉尼亞州",
+      "to": "維吉尼亞州",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "弗朗西絲·麥克多曼德",
+      "to": "法蘭西絲·麥朵曼",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "強生公司",
+      "to": "嬌生公司",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "彙編器",
+      "to": "組譯器",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "彙編語言",
+      "to": "組合語言",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "彩超",
+      "to": "彩色超音波",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "彼得·傑克遜",
+      "to": "彼得·傑克森",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "後勤支持",
+      "to": "後勤支援",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "後綴",
+      "to": "字尾",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "後臺進程",
+      "to": "背景處理程序",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "循環",
+      "to": "迴圈",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "德彪西",
+      "to": "德布西",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "德沃夏克",
+      "to": "德弗札克",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "心梗",
+      "to": "心肌梗塞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "心肌梗死",
+      "to": "心肌梗塞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "快閃存儲器",
+      "to": "快閃記憶體",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "急性呼吸窘迫綜合徵",
+      "to": "急性呼吸窘迫症候群",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "性能",
+      "to": "效能",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "惡意程序",
+      "to": "惡意程式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "意大利",
+      "to": "義大利",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "慢性疲勞綜合徵",
+      "to": "慢性疲勞症候群",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "應用程序",
+      "to": "應用程式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "戊型肝炎",
+      "to": "E型肝炎",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "戊肝",
+      "to": "E肝",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "戒斷綜合徵",
+      "to": "戒斷症候群",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "截取",
+      "to": "擷取",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "戴留斯",
+      "to": "戴流士",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "房撲",
+      "to": "心房撲動",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "房顫",
+      "to": "心房顫動",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "所羅門羣島",
+      "to": "索羅門群島",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "打印機",
+      "to": "印表機",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "打開",
+      "to": "開啟",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "批量",
+      "to": "批次",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "技術支持",
+      "to": "技術支援",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "抑鬱症",
+      "to": "憂鬱症",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "抽動穢語綜合徵",
+      "to": "妥瑞氏症",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "拉洛",
+      "to": "拉羅",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "拉莫",
+      "to": "拉摩",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "拉赫瑪尼諾夫",
+      "to": "拉赫曼尼諾夫",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "拋出",
+      "to": "丟擲",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "拷貝",
+      "to": "複製",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "持久性",
+      "to": "永續性",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "指針",
+      "to": "指標",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "捲積",
+      "to": "摺積",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "掃描儀",
+      "to": "掃描器",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "掛斷",
+      "to": "結束通話",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "採樣",
+      "to": "取樣",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "採樣率",
+      "to": "取樣率",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "接口",
+      "to": "介面",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "控件",
+      "to": "控制元件",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "搜索",
+      "to": "搜尋",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "撲熱息痛",
+      "to": "對乙醯胺基酚",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "操作數",
+      "to": "運算元",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "操作符",
+      "to": "運算子",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "操作系統",
+      "to": "作業系統",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "擴展",
+      "to": "擴充套件",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "擴展名",
+      "to": "副檔名",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "支持多平臺",
+      "to": "支援多平臺",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "散列",
+      "to": "雜湊",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "數字人文",
+      "to": "數位人文",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "數字印刷",
+      "to": "數位印刷",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "數字電子",
+      "to": "數位電子",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "數字電路",
+      "to": "數位電路",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "數據",
+      "to": "資料",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "數據倉庫",
+      "to": "資料倉儲",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "數據報",
+      "to": "資料包",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "數據庫",
+      "to": "資料庫",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "數據挖掘",
+      "to": "資料探勘",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "數據源",
+      "to": "資料來源",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "數組",
+      "to": "陣列",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "文件",
+      "to": "檔案",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "文件名",
+      "to": "檔名",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "文件夾",
+      "to": "資料夾",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "文件擴展名",
+      "to": "副檔名",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "文字處理",
+      "to": "文書處理",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "文檔",
+      "to": "文件",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "文萊",
+      "to": "汶萊",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "斯克里亞賓",
+      "to": "史克里亞賓",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "斯卡拉蒂",
+      "to": "史卡拉第",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "斯威士蘭",
+      "to": "史瓦濟蘭",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "斯洛文尼亞",
+      "to": "斯洛維尼亞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "斯特拉文斯基",
+      "to": "史特拉汶斯基",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "斯美塔那",
+      "to": "史麥塔納",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "斯蒂芬·斯皮爾伯格",
+      "to": "史蒂芬·史匹柏",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "新澤西",
+      "to": "紐澤西",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "新澤西州",
+      "to": "紐澤西州",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "新罕布什爾",
+      "to": "新罕布夏",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "新罕布什爾州",
+      "to": "新罕布夏州",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "新西蘭",
+      "to": "紐西蘭",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "施托克豪森",
+      "to": "史托克豪森",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "施特勞斯",
+      "to": "史特勞斯",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "映射",
+      "to": "對映",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "時分多址",
+      "to": "分時多重進接",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "時分複用",
+      "to": "分時多工",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "時鐘頻率",
+      "to": "時脈頻率",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "普羅科菲耶夫",
+      "to": "普羅高菲夫",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "晶閘管",
+      "to": "閘流體",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "晶體管",
+      "to": "電晶體",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "智能",
+      "to": "智慧",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "最終用戶",
+      "to": "終端使用者",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "有損壓縮",
+      "to": "有失真壓縮",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "服務器",
+      "to": "伺服器",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "朗·霍華德",
+      "to": "朗·霍華",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "本·阿弗萊克",
+      "to": "班·艾佛列克",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "本地代碼",
+      "to": "原生代碼",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "析構函數",
+      "to": "解構函式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "枚舉",
+      "to": "列舉",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "柏遼茲",
+      "to": "白遼士",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "查看",
+      "to": "檢視",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "格什溫",
+      "to": "蓋希文",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "格拉斯",
+      "to": "葛拉斯",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "格林卡",
+      "to": "葛令卡",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "格林納達",
+      "to": "格瑞那達",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "格里格",
+      "to": "葛利格",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "格魯吉亞",
+      "to": "喬治亞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "格魯吉亞共和國",
+      "to": "喬治亞共和國",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "桌面型",
+      "to": "桌上型",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "梅爾·吉布森",
+      "to": "梅爾·吉勃遜",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "梅西安",
+      "to": "梅湘",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "概率",
+      "to": "機率",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "榴蓮",
+      "to": "榴槤",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "構造函數",
+      "to": "建構函式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "構造器",
+      "to": "建構子",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "標識符",
+      "to": "識別符號",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "模塊",
+      "to": "模組",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "模擬電子",
+      "to": "類比電子",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "模擬電路",
+      "to": "類比電路",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "權限",
+      "to": "許可權",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "欣德米特",
+      "to": "興德密特",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "歐拉",
+      "to": "尤拉",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "歐萊雅",
+      "to": "萊雅",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "歐萊雅集團",
+      "to": "萊雅集團",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "正電子",
+      "to": "正子",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "正電子發射計算機斷層",
+      "to": "正子斷層造影",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "殭屍進程",
+      "to": "殭屍行程",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "殺毒",
+      "to": "防毒",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "比特",
+      "to": "位元",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "比特率",
+      "to": "位元率",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "毛里塔尼亞",
+      "to": "茅利塔尼亞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "毛里求斯",
+      "to": "模里西斯",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "氨基酸",
+      "to": "胺基酸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "氨苄西林",
+      "to": "安比西林",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "沃倫·比蒂",
+      "to": "華倫·比提",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "沃恩·威廉斯",
+      "to": "佛漢·威廉斯",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "沃爾頓",
+      "to": "華爾頓",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "沙特阿拉伯",
+      "to": "沙烏地阿拉伯",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "沙特阿美",
+      "to": "沙烏地阿美",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "沙特阿美公司",
+      "to": "沙烏地阿美公司",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "波分複用",
+      "to": "波長分波多工",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "波斯尼亞黑塞哥維那",
+      "to": "波士尼亞赫塞哥維納",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "津巴布韋",
+      "to": "辛巴威",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "洪都拉斯",
+      "to": "宏都拉斯",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "海菲茨",
+      "to": "海飛茲",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "消息",
+      "to": "訊息",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "涼菜",
+      "to": "冷盤",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "源文件",
+      "to": "原始檔",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "源碼",
+      "to": "原始碼",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "溢出",
+      "to": "溢位",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "溫納圖萬",
+      "to": "那杜",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "滾動條",
+      "to": "捲軸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "演示文稿",
+      "to": "簡報",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "漢坦病毒",
+      "to": "漢他病毒",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "潘德列茨基",
+      "to": "潘德列茲基",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "激光",
+      "to": "雷射",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "激活",
+      "to": "啟用",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "烏茲別克斯坦",
+      "to": "烏茲別克",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "無損壓縮",
+      "to": "無失真壓縮",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "父進程",
+      "to": "父行程",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "物理內存",
+      "to": "實體記憶體",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "物理地址",
+      "to": "實體地址",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "特拉華",
+      "to": "德拉瓦",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "特拉華州",
+      "to": "德拉瓦州",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "特立尼達和多巴哥",
+      "to": "千里達及托巴哥",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "狀態欄",
+      "to": "狀態列",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "獲得性免疫缺陷綜合徵",
+      "to": "後天免疫缺乏症候群",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "珀塞爾",
+      "to": "普賽爾",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "瑙魯",
+      "to": "諾魯",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "瓦努阿圖",
+      "to": "萬那杜",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "瓦格納",
+      "to": "華格納",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "甘氨酸",
+      "to": "甘胺酸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "用戶",
+      "to": "使用者",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "用戶名",
+      "to": "使用者名稱",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "用戶名下",
+      "to": "使用者名下",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "用戶名單",
+      "to": "使用者名單",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "用戶名字",
+      "to": "使用者名字",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "用戶名片",
+      "to": "使用者名片",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "用戶名稱",
+      "to": "使用者名稱",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "用戶名義",
+      "to": "使用者名義",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "用戶名錄",
+      "to": "使用者名錄",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "用戶名額",
+      "to": "使用者名額",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "甲型肝炎",
+      "to": "A型肝炎",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "甲硫氨酸",
+      "to": "甲硫胺酸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "甲肝",
+      "to": "A肝",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "界面",
+      "to": "介面",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "異亮氨酸",
+      "to": "異白胺酸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "異步",
+      "to": "非同步",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "癡呆症",
+      "to": "失智症",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "登錄",
+      "to": "登入",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "發佈",
+      "to": "釋出",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "發送",
+      "to": "傳送",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "白細胞",
+      "to": "白血球",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "的士",
+      "to": "計程車",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "盤片",
+      "to": "碟片",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "盤符",
+      "to": "磁碟機代號",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "盧旺達",
+      "to": "盧安達",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "目標代碼",
+      "to": "目的碼",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "相冊",
+      "to": "相簿",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "睡眠呼吸暫停綜合徵",
+      "to": "睡眠呼吸中止症",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "矢量",
+      "to": "向量",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "知識產權",
+      "to": "智慧財產權",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "短信",
+      "to": "簡訊",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "硬件",
+      "to": "硬體",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "硬盤",
+      "to": "硬碟",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "碼分多址",
+      "to": "分碼多重進接",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "碼率",
+      "to": "位元速率",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "磁盤",
+      "to": "磁碟",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "磁道",
+      "to": "磁軌",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "禁用",
+      "to": "停用",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "福雷",
+      "to": "佛瑞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "科恩兄弟",
+      "to": "柯恩兄弟",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "科摩羅",
+      "to": "葛摩",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "科普蘭",
+      "to": "柯普蘭",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "科特迪瓦",
+      "to": "象牙海岸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "科雷利",
+      "to": "柯雷利",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "移動數據",
+      "to": "行動數據",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "移動網絡",
+      "to": "行動網路",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "移動通信",
+      "to": "行動通訊",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "移動電話",
+      "to": "行動電話",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "程序代碼",
+      "to": "程式碼",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "程序員",
+      "to": "程式設計師",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "程序庫",
+      "to": "程式庫",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "程序設計",
+      "to": "程式設計",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "程序語言",
+      "to": "程式語言",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "穀氨酰胺",
+      "to": "麩醯胺酸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "穀氨酸",
+      "to": "麩胺酸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "穆索爾斯基",
+      "to": "穆索斯基",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "空分多址",
+      "to": "分空間多重進接",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "空分複用",
+      "to": "空間多工",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "空氣淨化器",
+      "to": "空氣清淨機",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "突尼斯",
+      "to": "突尼西亞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "窗口",
+      "to": "視窗",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "端口",
+      "to": "埠",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "算子",
+      "to": "運算子",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "算法",
+      "to": "演算法",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "簡·坎皮恩",
+      "to": "珍·康萍",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "米歇爾·阿扎納維西於斯",
+      "to": "米歇爾·哈札納維西斯",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "粘貼",
+      "to": "貼上",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "精氨酸",
+      "to": "精胺酸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "約瑟夫·曼凱維奇",
+      "to": "約瑟夫·孟威茲",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "紅心大戰",
+      "to": "傷心小棧",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "紅細胞",
+      "to": "紅血球",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "納米",
+      "to": "奈米",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "索馬里",
+      "to": "索馬利亞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "組件",
+      "to": "元件",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "組氨酸",
+      "to": "組胺酸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "絲氨酸",
+      "to": "絲胺酸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "綁定",
+      "to": "繫結",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "經前期綜合徵",
+      "to": "經前症候群",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "維瓦爾第",
+      "to": "韋瓦第",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "網上鄰居",
+      "to": "網路上的芳鄰",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "網吧",
+      "to": "網咖",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "網絡",
+      "to": "網路",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "網絡社區",
+      "to": "網路社群",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "網關",
+      "to": "閘道器",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "線程",
+      "to": "執行緒",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "編寫程序",
+      "to": "編寫程式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "編程",
+      "to": "程式設計",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "編程語言",
+      "to": "程式語言",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "縮略圖",
+      "to": "縮圖",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "縮進",
+      "to": "縮排",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "總線",
+      "to": "匯流排",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "纈氨酸",
+      "to": "纈胺酸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "缺省",
+      "to": "預設",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "羅伯特·懷斯",
+      "to": "勞勃·懷斯",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "羅伯特·本頓",
+      "to": "勞勃·班頓",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "羅伯特·澤米吉斯",
+      "to": "羅勃·辛密克斯",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "羅伯特·雷德福",
+      "to": "勞勃·瑞福",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "羅得島",
+      "to": "羅德島",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "羅得島州",
+      "to": "羅德島州",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "美屬維爾京羣島",
+      "to": "美屬維京群島",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "老人癡呆症",
+      "to": "老年失智症",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "老年性癡呆症",
+      "to": "老年失智症",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "老年癡呆症",
+      "to": "老年失智症",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "老撾",
+      "to": "寮國",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "老撾人民民主共和國",
+      "to": "寮人民民主共和國",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "聖基茨和尼維斯",
+      "to": "聖克里斯多福及尼維斯",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "聖文森特和格林納丁斯",
+      "to": "聖文森及格瑞那丁",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "聖盧西亞",
+      "to": "聖露西亞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "聖馬力諾",
+      "to": "聖馬利諾",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "聯繫",
+      "to": "聯絡",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "聯繫歷史",
+      "to": "通話記錄",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "聲明",
+      "to": "宣告",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "肖恩·貝克",
+      "to": "西恩·貝克",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "肖斯塔科維奇",
+      "to": "蕭士塔高維契",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "肖邦",
+      "to": "蕭邦",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "肯尼亞",
+      "to": "肯亞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "胰腺",
+      "to": "胰臟",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "胱氨酸",
+      "to": "胱胺酸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "脫機",
+      "to": "離線",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "脯氨酸",
+      "to": "脯胺酸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "腎病綜合徵",
+      "to": "腎病症候群",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "腕管綜合徵",
+      "to": "腕隧道症候群",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "腦梗",
+      "to": "腦梗塞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "腦梗死",
+      "to": "腦梗塞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "腳本",
+      "to": "指令碼",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "腸易激綜合徵",
+      "to": "大腸激躁症",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "自動轉屏",
+      "to": "自動旋轉螢幕",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "臺積公司",
+      "to": "台積公司",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "臺積電",
+      "to": "台積電",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "航天飛機",
+      "to": "太空梭",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "色氨酸",
+      "to": "色胺酸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "艾奧瓦",
+      "to": "愛荷華",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "艾奧瓦州",
+      "to": "愛荷華州",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "艾滋病",
+      "to": "愛滋病",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "艾滋病人",
+      "to": "愛滋病患",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "艾滋病毒",
+      "to": "愛滋病毒",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "艾瑪·托馬斯",
+      "to": "艾瑪·湯瑪斯",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "芯片",
+      "to": "晶片",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "花屏",
+      "to": "破圖",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "苯丙氨酸",
+      "to": "苯丙胺酸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "英偉達",
+      "to": "輝達",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "莫扎特",
+      "to": "莫札特",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "莫桑比克",
+      "to": "莫三比克",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "菜單",
+      "to": "選單",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "萊索托",
+      "to": "賴索托",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "萬維網",
+      "to": "全球資訊網",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "萬象",
+      "to": "永珍",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "蒂佩特",
+      "to": "提佩特",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "薩拉薩蒂",
+      "to": "薩拉沙泰",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "薩蒂",
+      "to": "薩提",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "藍屏",
+      "to": "藍色畫面",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "蘇氨酸",
+      "to": "蘇胺酸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "蘇里南",
+      "to": "蘇利南",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "虛函數",
+      "to": "虛擬函式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "虛擬機",
+      "to": "虛擬機器",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "血紅蛋白",
+      "to": "血紅素",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "表達式",
+      "to": "表示式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "複印",
+      "to": "影印",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "複選按鈕",
+      "to": "核取按鈕",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "複選框",
+      "to": "核取方塊",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "西弗吉尼亞",
+      "to": "西維吉尼亞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "西弗吉尼亞州",
+      "to": "西維吉尼亞州",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "西德尼·波拉克",
+      "to": "薛尼·波拉克",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "西貝柳斯",
+      "to": "西貝流士",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "視圖",
+      "to": "檢視",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "視頻",
+      "to": "影片",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "視頻會議",
+      "to": "視訊會議",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "視頻通話",
+      "to": "視訊通話",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "解釋器",
+      "to": "直譯器",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "觸摸",
+      "to": "觸控",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "觸摸屏",
+      "to": "觸控式螢幕",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "計算機安全",
+      "to": "電腦保安",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "計算機斷層",
+      "to": "電腦斷層",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "計算機科學",
+      "to": "電腦科學",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "計算機程序",
+      "to": "電腦程式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "設備",
+      "to": "裝置",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "設置",
+      "to": "設定",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "註冊機",
+      "to": "序號產生器",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "註冊表",
+      "to": "登錄檔",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "註銷",
+      "to": "登出",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "詞組",
+      "to": "片語",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "詹姆斯·卡梅隆",
+      "to": "詹姆斯·卡麥隆",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "調度",
+      "to": "排程",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "調用",
+      "to": "呼叫",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "調色板",
+      "to": "調色盤",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "調製",
+      "to": "調變",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "調製解調器",
+      "to": "數據機",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "調試",
+      "to": "除錯",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "調試器",
+      "to": "偵錯程式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "變量",
+      "to": "變數",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "貝利尼",
+      "to": "貝里尼",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "貝寧",
+      "to": "貝南",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "賬單",
+      "to": "帳單",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "賬戶",
+      "to": "帳戶",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "賬號",
+      "to": "帳號",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "賴希",
+      "to": "萊許",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "賴氨酸",
+      "to": "離胺酸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "贊比亞",
+      "to": "尚比亞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "超聲波",
+      "to": "超音波",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "蹦極",
+      "to": "高空彈跳",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "軟件",
+      "to": "軟體",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "軟驅",
+      "to": "軟碟機",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "輔音",
+      "to": "子音",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "轉義字符",
+      "to": "跳脫字元",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "通信",
+      "to": "通訊",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "通訊卡",
+      "to": "通話卡",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "通配符",
+      "to": "萬用字元",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "連接",
+      "to": "連線",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "連接器",
+      "to": "聯結器",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "進制",
+      "to": "進位制",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "進程管理",
+      "to": "行程管理",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "進程間通信",
+      "to": "行程間通訊",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "運算符",
+      "to": "運算子",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "運行",
+      "to": "執行",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "運行程序",
+      "to": "執行程式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "過程式編程",
+      "to": "程序式程式設計",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "遞歸",
+      "to": "遞迴",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "遠程",
+      "to": "遠端",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "適配器",
+      "to": "介面卡",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "邁克·尼科爾斯",
+      "to": "麥克·尼可斯",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "邁克爾·道格拉斯",
+      "to": "麥克·道格拉斯",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "邏輯門",
+      "to": "邏輯閘",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "酪氨酸",
+      "to": "酪胺酸",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "里姆斯基-科薩科夫",
+      "to": "林姆斯基-高沙可夫",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "重命名",
+      "to": "重新命名",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "重裝",
+      "to": "重灌",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "重載",
+      "to": "過載",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "金屬氧化物半導體",
+      "to": "金氧半導體",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "錄像",
+      "to": "錄影",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "鏈接",
+      "to": "連結",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "鏈表",
+      "to": "連結串列",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "鏡像",
+      "to": "映象",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "門德爾松",
+      "to": "孟德爾頌",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "門戶網站",
+      "to": "入口網站",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "門電路",
+      "to": "閘電路",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "閃存",
+      "to": "快閃記憶體",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "開市客",
+      "to": "好市多",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "開市客公司",
+      "to": "好市多公司",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "開源社區",
+      "to": "開源社群",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "關係數據庫",
+      "to": "關聯式資料庫",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "阻滯劑",
+      "to": "阻斷劑",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "阿司匹林",
+      "to": "阿斯匹靈",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "阿塞拜疆",
+      "to": "亞塞拜然",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "阿拉伯聯合酋長國",
+      "to": "阿拉伯聯合大公國",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "阿斯利康",
+      "to": "阿斯特捷利康",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "阿斯利康公司",
+      "to": "阿斯特捷利康公司",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "阿爾茨海默氏症",
+      "to": "阿茲海默氏症",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "阿爾茨海默病",
+      "to": "阿茲海默症",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "阿爾茨海默症",
+      "to": "阿茲海默症",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "阿黛爾·羅曼斯基",
+      "to": "愛黛兒·羅曼斯基",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "隊列",
+      "to": "佇列",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "雅納切克",
+      "to": "楊納傑克",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "集成",
+      "to": "整合",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "集成電路",
+      "to": "積體電路",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "集羣",
+      "to": "叢集",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "雷諾綜合徵",
+      "to": "雷諾氏症候群",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "霍洛維茨",
+      "to": "霍洛維茲",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "面向對象",
+      "to": "物件導向",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "面向過程",
+      "to": "程序導向",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "韋伯恩",
+      "to": "韋本",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "音頻",
+      "to": "音訊",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "頁眉",
+      "to": "頁首",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "頁腳",
+      "to": "頁尾",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "項目",
+      "to": "專案",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "預處理器",
+      "to": "前處理器",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "頭文件",
+      "to": "標頭檔案",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "頻分多址",
+      "to": "分頻多重進接",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "頻分複用",
+      "to": "分頻多工",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "類型",
+      "to": "型別",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "類模板",
+      "to": "類别範本",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "顯像管",
+      "to": "映象管",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "顯存",
+      "to": "視訊記憶體",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "飛行模式",
+      "to": "飛航模式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "首席信息官",
+      "to": "資訊長",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "首席執行官",
+      "to": "執行長",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "首席技術官",
+      "to": "技術長",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "首席運營官",
+      "to": "營運長",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "香農",
+      "to": "夏農",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "馬丁·斯科塞斯",
+      "to": "馬丁·史柯西斯",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "馬凡綜合徵",
+      "to": "馬凡氏症候群",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "馬方綜合徵",
+      "to": "馬凡氏症候群",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "馬爾代夫",
+      "to": "馬爾地夫",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "馬薩諸塞",
+      "to": "麻薩諸塞",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "馬薩諸塞州",
+      "to": "麻薩諸塞州",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "馬里共和國",
+      "to": "馬利共和國",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "驅動程序",
+      "to": "驅動程式",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "高性能計算",
+      "to": "高效能運算",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "高端",
+      "to": "高階",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "高級搜索",
+      "to": "進階搜尋",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "高級設置",
+      "to": "進階設定",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "高級語言",
+      "to": "高階語言",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "高級選項",
+      "to": "進階選項",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "高速緩存",
+      "to": "快取記憶體",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "鮑羅丁",
+      "to": "包羅定",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "黃體酮",
+      "to": "黃體素",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "黑客",
+      "to": "駭客",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "默認",
+      "to": "預設",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "默認值",
+      "to": "預設值",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "點擊",
+      "to": "點選",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "鼠標",
+      "to": "滑鼠",
+      "category": "OpenCC 台灣標準詞庫"
+    },
+    {
+      "from": "电瓶车",
+      "to": "電動機車",
+      "category": "生活與日常"
+    },
+    {
+      "from": "打的",
+      "to": "搭計程車",
+      "category": "生活與日常"
+    },
+    {
+      "from": "公共汽车",
+      "to": "公車",
+      "category": "生活與日常"
+    },
+    {
+      "from": "大巴",
+      "to": "大巴士",
+      "category": "生活與日常"
+    },
+    {
+      "from": "中巴",
+      "to": "中巴士",
+      "category": "生活與日常"
+    },
+    {
+      "from": "汽车站",
+      "to": "客運站",
+      "category": "生活與日常"
+    },
+    {
+      "from": "轮渡",
+      "to": "渡輪",
+      "category": "生活與日常"
+    },
+    {
+      "from": "游轮",
+      "to": "郵輪",
+      "category": "生活與日常"
+    },
+    {
+      "from": "机动车道",
+      "to": "汽車道",
+      "category": "生活與日常"
+    },
+    {
+      "from": "非机动车道",
+      "to": "慢車道",
+      "category": "生活與日常"
+    },
+    {
+      "from": "芝士",
+      "to": "起司",
+      "category": "生活與日常"
+    },
+    {
+      "from": "黄油",
+      "to": "奶油",
+      "category": "生活與日常"
+    },
+    {
+      "from": "盒饭",
+      "to": "便當",
+      "category": "生活與日常"
+    },
+    {
+      "from": "快餐",
+      "to": "速食",
+      "category": "生活與日常"
+    },
+    {
+      "from": "堂食",
+      "to": "內用",
+      "category": "生活與日常"
+    },
+    {
+      "from": "纯净水",
+      "to": "純水",
+      "category": "生活與日常"
+    },
+    {
+      "from": "蛋黄酱",
+      "to": "美乃滋",
+      "category": "生活與日常"
+    },
+    {
+      "from": "薯片",
+      "to": "洋芋片",
+      "category": "生活與日常"
+    },
+    {
+      "from": "意面",
+      "to": "義大利麵",
+      "category": "生活與日常"
+    },
+    {
+      "from": "泡沫塑料",
+      "to": "泡棉",
+      "category": "生活與日常"
+    },
+    {
+      "from": "硅胶",
+      "to": "矽膠",
+      "category": "生活與日常"
+    },
+    {
+      "from": "硅片",
+      "to": "矽晶片",
+      "category": "生活與日常"
+    },
+    {
+      "from": "纳米技术",
+      "to": "奈米技術",
+      "category": "生活與日常"
+    },
+    {
+      "from": "玻璃钢",
+      "to": "玻璃纖維",
+      "category": "生活與日常"
+    },
+    {
+      "from": "可降解",
+      "to": "可分解",
+      "category": "生活與日常"
+    },
+    {
+      "from": "斯巴鲁",
+      "to": "速霸陸",
+      "category": "生活與日常"
+    },
+    {
+      "from": "雷克萨斯",
+      "to": "凌志",
+      "category": "生活與日常"
+    },
+    {
+      "from": "兰博基尼",
+      "to": "藍寶堅尼",
+      "category": "生活與日常"
+    },
+    {
+      "from": "沃尔沃",
+      "to": "富豪",
+      "category": "生活與日常"
+    },
+    {
+      "from": "油管",
+      "to": "YouTube",
+      "category": "生活與日常"
+    },
+    {
+      "from": "赛百味",
+      "to": "Subway",
+      "category": "生活與日常"
+    },
+    {
+      "from": "阿迪达斯",
+      "to": "Adidas",
+      "category": "生活與日常"
+    },
+    {
+      "from": "优衣库",
+      "to": "UNIQLO",
+      "category": "生活與日常"
+    },
+    {
+      "from": "音箱",
+      "to": "音響",
+      "category": "生活與日常"
+    },
+    {
+      "from": "转换器",
+      "to": "轉接器",
+      "category": "生活與日常"
+    },
+    {
+      "from": "电饭煲",
+      "to": "電鍋",
+      "category": "生活與日常"
+    },
+    {
+      "from": "电饭锅",
+      "to": "電鍋",
+      "category": "生活與日常"
+    },
+    {
+      "from": "榨汁机",
+      "to": "果汁機",
+      "category": "生活與日常"
+    },
+    {
+      "from": "加湿器",
+      "to": "加濕器",
+      "category": "生活與日常"
+    },
+    {
+      "from": "除湿机",
+      "to": "除濕機",
+      "category": "生活與日常"
+    },
+    {
+      "from": "电吹风",
+      "to": "吹風機",
+      "category": "生活與日常"
+    },
+    {
+      "from": "剃须刀",
+      "to": "刮鬍刀",
+      "category": "生活與日常"
+    },
+    {
+      "from": "卷发棒",
+      "to": "電捲棒",
+      "category": "生活與日常"
+    },
+    {
+      "from": "直发器",
+      "to": "離子夾",
+      "category": "生活與日常"
+    },
+    {
+      "from": "千米",
+      "to": "公里",
+      "category": "生活與日常"
+    },
+    {
+      "from": "厘米",
+      "to": "公分",
+      "category": "生活與日常"
+    },
+    {
+      "from": "毫米",
+      "to": "公釐",
+      "category": "生活與日常"
+    },
+    {
+      "from": "千克",
+      "to": "公斤",
+      "category": "生活與日常"
+    },
+    {
+      "from": "平方米",
+      "to": "平方公尺",
+      "category": "生活與日常"
+    },
+    {
+      "from": "立方米",
+      "to": "立方公尺",
+      "category": "生活與日常"
+    },
+    {
+      "from": "语法",
+      "to": "文法",
+      "category": "生活與日常"
+    },
+    {
+      "from": "主语",
+      "to": "主詞",
+      "category": "生活與日常"
+    },
+    {
+      "from": "谓语",
+      "to": "動詞",
+      "category": "生活與日常"
+    },
+    {
+      "from": "宾语",
+      "to": "受詞",
+      "category": "生活與日常"
+    },
+    {
+      "from": "定语",
+      "to": "形容詞",
+      "category": "生活與日常"
+    },
+    {
+      "from": "状语",
+      "to": "副詞",
+      "category": "生活與日常"
+    },
+    {
+      "from": "从句",
+      "to": "子句",
+      "category": "生活與日常"
+    },
+    {
+      "from": "普通话",
+      "to": "國語",
+      "category": "生活與日常"
+    },
+    {
+      "from": "滑冰",
+      "to": "溜冰",
+      "category": "生活與日常"
+    },
+    {
+      "from": "轮滑",
+      "to": "直排輪",
+      "category": "生活與日常"
+    },
+    {
+      "from": "瑜伽",
+      "to": "瑜珈",
+      "category": "生活與日常"
+    },
+    {
+      "from": "普拉提",
+      "to": "皮拉提斯",
+      "category": "生活與日常"
+    },
+    {
+      "from": "多少克",
+      "to": "多少公克",
+      "category": "生活與日常"
+    },
+    {
+      "from": "0天后",
+      "to": "0天後",
+      "category": "生活與日常"
+    },
+    {
+      "from": "1天后",
+      "to": "1天後",
+      "category": "生活與日常"
+    },
+    {
+      "from": "2天后",
+      "to": "2天後",
+      "category": "生活與日常"
+    },
+    {
+      "from": "3天后",
+      "to": "3天後",
+      "category": "生活與日常"
+    },
+    {
+      "from": "4天后",
+      "to": "4天後",
+      "category": "生活與日常"
+    },
+    {
+      "from": "5天后",
+      "to": "5天後",
+      "category": "生活與日常"
+    },
+    {
+      "from": "6天后",
+      "to": "6天後",
+      "category": "生活與日常"
+    },
+    {
+      "from": "7天后",
+      "to": "7天後",
+      "category": "生活與日常"
+    },
+    {
+      "from": "8天后",
+      "to": "8天後",
+      "category": "生活與日常"
+    },
+    {
+      "from": "9天后",
+      "to": "9天後",
+      "category": "生活與日常"
+    },
+    {
+      "from": "〇天后",
+      "to": "〇天後",
+      "category": "生活與日常"
+    },
+    {
+      "from": "云服务",
+      "to": "雲端服務",
+      "category": "科技與數位"
+    },
+    {
+      "from": "云服务器",
+      "to": "雲端伺服器",
+      "category": "科技與數位"
+    },
+    {
+      "from": "神经网络",
+      "to": "神經網路",
+      "category": "科技與數位"
+    },
+    {
+      "from": "计算机",
+      "to": "電腦",
+      "category": "科技與數位"
+    },
+    {
+      "from": "计算机视觉",
+      "to": "電腦視覺",
+      "category": "科技與數位"
+    },
+    {
+      "from": "负载均衡",
+      "to": "負載平衡",
+      "category": "科技與數位"
+    },
+    {
+      "from": "集成测试",
+      "to": "整合測試",
+      "category": "科技與數位"
+    },
+    {
+      "from": "端到端测试",
+      "to": "端對端測試",
+      "category": "科技與數位"
+    },
+    {
+      "from": "持续集成",
+      "to": "持續整合",
+      "category": "科技與數位"
+    },
+    {
+      "from": "代码审查",
+      "to": "程式碼審查",
+      "category": "科技與數位"
+    },
+    {
+      "from": "代码重构",
+      "to": "程式碼重構",
+      "category": "科技與數位"
+    },
+    {
+      "from": "全栈",
+      "to": "全端",
+      "category": "科技與數位"
+    },
+    {
+      "from": "返回错误码",
+      "to": "傳回錯誤碼",
+      "category": "科技與數位"
+    },
+    {
+      "from": "移动端",
+      "to": "行動裝置",
+      "category": "科技與數位"
+    },
+    {
+      "from": "更新应用之后",
+      "to": "更新應用程式之後",
+      "category": "科技與數位"
+    },
+    {
+      "from": "这个应用一直闪退",
+      "to": "這個應用程式一直閃退",
+      "category": "科技與數位"
+    },
+    {
+      "from": "这个应用一直",
+      "to": "這個應用程式一直",
+      "category": "科技與數位"
+    },
+    {
+      "from": "服务端",
+      "to": "伺服器端",
+      "category": "科技與數位"
+    },
+    {
+      "from": "服务端返回错误信息",
+      "to": "伺服器端回傳錯誤資訊",
+      "category": "科技與數位"
+    },
+    {
+      "from": "安卓",
+      "to": "Android",
+      "category": "科技與數位"
+    },
+    {
+      "from": "苹果手机",
+      "to": "Apple 手機",
+      "category": "科技與數位"
+    },
+    {
+      "from": "苹果电脑",
+      "to": "Apple 電腦",
+      "category": "科技與數位"
+    },
+    {
+      "from": "苹果公司",
+      "to": "Apple 公司",
+      "category": "科技與數位"
+    },
+    {
+      "from": "许可证",
+      "to": "授權條款",
+      "category": "科技與數位"
+    },
+    {
+      "from": "补丁",
+      "to": "修補程式",
+      "category": "科技與數位"
+    },
+    {
+      "from": "依赖项",
+      "to": "相依套件",
+      "category": "科技與數位"
+    },
+    {
+      "from": "更新依赖",
+      "to": "更新相依套件",
+      "category": "科技與數位"
+    },
+    {
+      "from": "依赖大量数据",
+      "to": "依賴大量資料",
+      "category": "科技與數位"
+    },
+    {
+      "from": "包管理器",
+      "to": "套件管理員",
+      "category": "科技與數位"
+    },
+    {
+      "from": "并重新构建项目",
+      "to": "並重新建置專案",
+      "category": "科技與數位"
+    },
+    {
+      "from": "重新构建项目",
+      "to": "重新建置專案",
+      "category": "科技與數位"
+    },
+    {
+      "from": "并发布版本",
+      "to": "並發布版本",
+      "category": "科技與數位"
+    },
+    {
+      "from": "灰度发布",
+      "to": "灰度發布",
+      "category": "科技與數位"
+    },
+    {
+      "from": "仪表盘",
+      "to": "儀表板",
+      "category": "科技與數位"
+    },
+    {
+      "from": "数据分析",
+      "to": "資料分析",
+      "category": "科技與數位"
+    },
+    {
+      "from": "采样法",
+      "to": "取樣法",
+      "category": "科技與數位"
+    },
+    {
+      "from": "数据湖",
+      "to": "資料湖",
+      "category": "科技與數位"
+    },
+    {
+      "from": "数据管道",
+      "to": "資料管線",
+      "category": "科技與數位"
+    },
+    {
+      "from": "通信技术",
+      "to": "通訊技術",
+      "category": "科技與數位"
+    },
+    {
+      "from": "通信系统",
+      "to": "通訊系統",
+      "category": "科技與數位"
+    },
+    {
+      "from": "光纤通信",
+      "to": "光纖通訊",
+      "category": "科技與數位"
+    },
+    {
+      "from": "光纤通信系统",
+      "to": "光纖通訊系統",
+      "category": "科技與數位"
+    },
+    {
+      "from": "互联网协议",
+      "to": "網際網路協定",
+      "category": "科技與數位"
+    },
+    {
+      "from": "工作流",
+      "to": "工作流程",
+      "category": "科技與數位"
+    },
+    {
+      "from": "工作流配置",
+      "to": "工作流程設定",
+      "category": "科技與數位"
+    },
+    {
+      "from": "持续集成流水线",
+      "to": "持續整合管線",
+      "category": "科技與數位"
+    },
+    {
+      "from": "持续集成流水线已经通过",
+      "to": "持續整合管線已經通過",
+      "category": "科技與數位"
+    },
+    {
+      "from": "构建流水线已经通过",
+      "to": "建置管線已經通過",
+      "category": "科技與數位"
+    },
+    {
+      "from": "部署流水线已经通过",
+      "to": "部署管線已經通過",
+      "category": "科技與數位"
+    },
+    {
+      "from": "构建流水线",
+      "to": "建置管線",
+      "category": "科技與數位"
+    },
+    {
+      "from": "部署流水线",
+      "to": "部署管線",
+      "category": "科技與數位"
+    },
+    {
+      "from": "流水线失败",
+      "to": "管線失敗",
+      "category": "科技與數位"
+    },
+    {
+      "from": "批处理",
+      "to": "批次處理",
+      "category": "科技與數位"
+    },
+    {
+      "from": "流处理",
+      "to": "串流處理",
+      "category": "科技與數位"
+    },
+    {
+      "from": "消息队列",
+      "to": "訊息佇列",
+      "category": "科技與數位"
+    },
+    {
+      "from": "发布订阅",
+      "to": "發布訂閱",
+      "category": "科技與數位"
+    },
+    {
+      "from": "子域名",
+      "to": "子網域",
+      "category": "科技與數位"
+    },
+    {
+      "from": "密钥轮换",
+      "to": "金鑰輪替",
+      "category": "科技與數位"
+    },
+    {
+      "from": "访问令牌",
+      "to": "存取權杖",
+      "category": "科技與數位"
+    },
+    {
+      "from": "刷新令牌",
+      "to": "重新整理權杖",
+      "category": "科技與數位"
+    },
+    {
+      "from": "个人访问令牌",
+      "to": "個人存取權杖",
+      "category": "科技與數位"
+    },
+    {
+      "from": "身份验证",
+      "to": "身分驗證",
+      "category": "科技與數位"
+    },
+    {
+      "from": "数字签名",
+      "to": "數位簽章",
+      "category": "科技與數位"
+    },
+    {
+      "from": "沙箱",
+      "to": "沙盒",
+      "category": "科技與數位"
+    },
+    {
+      "from": "从节点",
+      "to": "從屬節點",
+      "category": "科技與數位"
+    },
+    {
+      "from": "高可用",
+      "to": "高可用性",
+      "category": "科技與數位"
+    },
+    {
+      "from": "恢复备份",
+      "to": "還原備份",
+      "category": "科技與數位"
+    },
+    {
+      "from": "关注频道",
+      "to": "追蹤頻道",
+      "category": "科技與數位"
+    },
+    {
+      "from": "支持自动补全",
+      "to": "支援自動補全",
+      "category": "科技與數位"
+    },
+    {
+      "from": "默认密码",
+      "to": "預設密碼",
+      "category": "科技與數位"
+    },
+    {
+      "from": "字段默认",
+      "to": "欄位預設",
+      "category": "科技與數位"
+    },
+    {
+      "from": "程序启动",
+      "to": "程式啟動",
+      "category": "科技與數位"
+    },
+    {
+      "from": "程序退出",
+      "to": "程式退出",
+      "category": "科技與數位"
+    },
+    {
+      "from": "库提供",
+      "to": "函式庫提供",
+      "category": "科技與數位"
+    },
+    {
+      "from": "浏览器控制台",
+      "to": "瀏覽器主控台",
+      "category": "科技與數位"
+    },
+    {
+      "from": "错误排查",
+      "to": "錯誤排除",
+      "category": "科技與數位"
+    },
+    {
+      "from": "问题排查",
+      "to": "問題排除",
+      "category": "科技與數位"
+    },
+    {
+      "from": "排错指南",
+      "to": "疑難排解指南",
+      "category": "科技與數位"
+    },
+    {
+      "from": "死锁",
+      "to": "死結",
+      "category": "科技與數位"
+    },
+    {
+      "from": "竞态条件",
+      "to": "競爭條件",
+      "category": "科技與數位"
+    },
+    {
+      "from": "存储过程",
+      "to": "預存程序",
+      "category": "科技與數位"
+    },
+    {
+      "from": "代码仓库",
+      "to": "程式碼儲存庫",
+      "category": "科技與數位"
+    },
+    {
+      "from": "拉取请求",
+      "to": "Pull Request",
+      "category": "科技與數位"
+    },
+    {
+      "from": "接口返回",
+      "to": "介面回傳",
+      "category": "科技與數位"
+    },
+    {
+      "from": "返回状态码",
+      "to": "回傳狀態碼",
+      "category": "科技與數位"
+    },
+    {
+      "from": "面包屑",
+      "to": "麵包屑導覽",
+      "category": "科技與數位"
+    },
+    {
+      "from": "下拉菜单",
+      "to": "下拉式選單",
+      "category": "科技與數位"
+    },
+    {
+      "from": "弹窗",
+      "to": "彈出視窗",
+      "category": "科技與數位"
+    },
+    {
+      "from": "模态框",
+      "to": "模態對話框",
+      "category": "科技與數位"
+    },
+    {
+      "from": "文本框",
+      "to": "文字方塊",
+      "category": "科技與數位"
+    },
+    {
+      "from": "下拉框",
+      "to": "下拉式方塊",
+      "category": "科技與數位"
+    },
+    {
+      "from": "单选框",
+      "to": "選項按鈕",
+      "category": "科技與數位"
+    },
+    {
+      "from": "滑块",
+      "to": "滑桿",
+      "category": "科技與數位"
+    },
+    {
+      "from": "进度条",
+      "to": "進度列",
+      "category": "科技與數位"
+    },
+    {
+      "from": "加载中",
+      "to": "載入中",
+      "category": "科技與數位"
+    },
+    {
+      "from": "骨架屏",
+      "to": "骨架畫面",
+      "category": "科技與數位"
+    },
+    {
+      "from": "懒加载",
+      "to": "延遲載入",
+      "category": "科技與數位"
+    },
+    {
+      "from": "虚拟列表",
+      "to": "虛擬清單",
+      "category": "科技與數位"
+    },
+    {
+      "from": "无限滚动",
+      "to": "無限捲動",
+      "category": "科技與數位"
+    },
+    {
+      "from": "配置项",
+      "to": "設定項目",
+      "category": "科技與數位"
+    },
+    {
+      "from": "锁文件",
+      "to": "鎖定檔",
+      "category": "科技與數位"
+    },
+    {
+      "from": "请求头",
+      "to": "請求標頭",
+      "category": "科技與數位"
+    },
+    {
+      "from": "响应头",
+      "to": "回應標頭",
+      "category": "科技與數位"
+    },
+    {
+      "from": "接口返回的响应头",
+      "to": "介面傳回的回應標頭",
+      "category": "科技與數位"
+    },
+    {
+      "from": "请求签名",
+      "to": "請求簽章",
+      "category": "科技與數位"
+    },
+    {
+      "from": "请求超时",
+      "to": "請求逾時",
+      "category": "科技與數位"
+    },
+    {
+      "from": "错误消息",
+      "to": "錯誤訊息",
+      "category": "科技與數位"
+    },
+    {
+      "from": "启用调试模式",
+      "to": "啟用偵錯模式",
+      "category": "科技與數位"
+    },
+    {
+      "from": "日志等级可以在启动时覆盖",
+      "to": "記錄等級可以在啟動時覆寫",
+      "category": "科技與數位"
+    },
+    {
+      "from": "支持布尔值",
+      "to": "支援布林值",
+      "category": "科技與數位"
+    },
+    {
+      "from": "数据库连接池达到上限",
+      "to": "資料庫連線集區達到上限",
+      "category": "科技與數位"
+    },
+    {
+      "from": "监听窗口大小变化",
+      "to": "監聽視窗大小變更",
+      "category": "科技與數位"
+    },
+    {
+      "from": "请把补丁合并到主分支",
+      "to": "請將修補程式合併到主要分支",
+      "category": "科技與數位"
+    },
+    {
+      "from": "进程退出前会释放临时文件",
+      "to": "處理程序結束前會釋放暫存檔案",
+      "category": "科技與數位"
+    },
+    {
+      "from": "缓存键包含用户标识和区域代码",
+      "to": "快取索引鍵包含使用者識別碼和區域代碼",
+      "category": "科技與數位"
+    },
+    {
+      "from": "程序会在后台监听端口",
+      "to": "程式會在背景監聽連接埠",
+      "category": "科技與數位"
+    },
+    {
+      "from": "依赖库",
+      "to": "相依性程式庫",
+      "category": "科技與數位"
+    },
+    {
+      "from": "机械硬盘",
+      "to": "機械硬碟",
+      "category": "科技與數位"
+    },
+    {
+      "from": "触摸板",
+      "to": "觸控板",
+      "category": "科技與數位"
+    },
+    {
+      "from": "摄像头",
+      "to": "攝影機",
+      "category": "科技與數位"
+    },
+    {
+      "from": "交换机",
+      "to": "交換器",
+      "category": "科技與數位"
+    },
+    {
+      "from": "回收站",
+      "to": "資源回收桶",
+      "category": "科技與數位"
+    },
+    {
+      "from": "快捷方式",
+      "to": "捷徑",
+      "category": "科技與數位"
+    },
+    {
+      "from": "控制面板",
+      "to": "控制台",
+      "category": "科技與數位"
+    },
+    {
+      "from": "通知区",
+      "to": "通知區域",
+      "category": "科技與數位"
+    },
+    {
+      "from": "开始菜单",
+      "to": "開始功能表",
+      "category": "科技與數位"
+    },
+    {
+      "from": "批处理文件",
+      "to": "批次檔",
+      "category": "科技與數位"
+    },
+    {
+      "from": "分割线",
+      "to": "分隔線",
+      "category": "科技與數位"
+    },
+    {
+      "from": "标签页",
+      "to": "分頁標籤",
+      "category": "科技與數位"
+    },
+    {
+      "from": "工具栏",
+      "to": "工具列",
+      "category": "科技與數位"
+    },
+    {
+      "from": "导航栏",
+      "to": "導覽列",
+      "category": "科技與數位"
+    },
+    {
+      "from": "搜索框",
+      "to": "搜尋框",
+      "category": "科技與數位"
+    },
+    {
+      "from": "字号",
+      "to": "字級",
+      "category": "科技與數位"
+    },
+    {
+      "from": "下划线",
+      "to": "底線",
+      "category": "科技與數位"
+    },
+    {
+      "from": "居中",
+      "to": "置中",
+      "category": "科技與數位"
+    },
+    {
+      "from": "左对齐",
+      "to": "靠左對齊",
+      "category": "科技與數位"
+    },
+    {
+      "from": "右对齐",
+      "to": "靠右對齊",
+      "category": "科技與數位"
+    },
+    {
+      "from": "两端对齐",
+      "to": "左右對齊",
+      "category": "科技與數位"
+    },
+    {
+      "from": "跨站脚本",
+      "to": "跨站腳本攻擊",
+      "category": "科技與數位"
+    },
+    {
+      "from": "拒绝服务",
+      "to": "阻斷服務",
+      "category": "科技與數位"
+    },
+    {
+      "from": "勒索软件",
+      "to": "勒索軟體",
+      "category": "科技與數位"
+    },
+    {
+      "from": "木马程序",
+      "to": "木馬程式",
+      "category": "科技與數位"
+    },
+    {
+      "from": "木马软件",
+      "to": "木馬程式",
+      "category": "科技與數位"
+    },
+    {
+      "from": "恶意软件",
+      "to": "惡意軟體",
+      "category": "科技與數位"
+    },
+    {
+      "from": "安全审计",
+      "to": "資安稽核",
+      "category": "科技與數位"
+    },
+    {
+      "from": "支持深色模式",
+      "to": "支援深色模式",
+      "category": "科技與數位"
+    },
+    {
+      "from": "文件系统",
+      "to": "檔案系統",
+      "category": "科技與數位"
+    },
+    {
+      "from": "临时文件",
+      "to": "暫存檔",
+      "category": "科技與數位"
+    },
+    {
+      "from": "文件路径",
+      "to": "檔案路徑",
+      "category": "科技與數位"
+    },
+    {
+      "from": "文件格式",
+      "to": "檔案格式",
+      "category": "科技與數位"
+    },
+    {
+      "from": "文件大小",
+      "to": "檔案大小",
+      "category": "科技與數位"
+    },
+    {
+      "from": "上传文件",
+      "to": "上傳檔案",
+      "category": "科技與數位"
+    },
+    {
+      "from": "下载文件",
+      "to": "下載檔案",
+      "category": "科技與數位"
+    },
+    {
+      "from": "删除文件",
+      "to": "刪除檔案",
+      "category": "科技與數位"
+    },
+    {
+      "from": "打开文件",
+      "to": "開啟檔案",
+      "category": "科技與數位"
+    },
+    {
+      "from": "程序开发",
+      "to": "程式開發",
+      "category": "科技與數位"
+    },
+    {
+      "from": "后台程序",
+      "to": "背景程式",
+      "category": "科技與數位"
+    },
+    {
+      "from": "对象存储",
+      "to": "物件儲存",
+      "category": "科技與數位"
+    },
+    {
+      "from": "二进制",
+      "to": "二進位",
+      "category": "科技與數位"
+    },
+    {
+      "from": "十进制",
+      "to": "十進位",
+      "category": "科技與數位"
+    },
+    {
+      "from": "八进制",
+      "to": "八進位",
+      "category": "科技與數位"
+    },
+    {
+      "from": "十六进制",
+      "to": "十六進位",
+      "category": "科技與數位"
+    },
+    {
+      "from": "二进制文件",
+      "to": "二進位檔案",
+      "category": "科技與數位"
+    },
+    {
+      "from": "后台程序里的日志文件",
+      "to": "背景程式裡的記錄檔",
+      "category": "科技與數位"
+    },
+    {
+      "from": "热重载",
+      "to": "熱重新載入",
+      "category": "科技與數位"
+    },
+    {
+      "from": "下载文件夹",
+      "to": "下載資料夾",
+      "category": "科技與數位"
+    },
+    {
+      "from": "录像带",
+      "to": "錄影帶",
+      "category": "科技與數位"
+    },
+    {
+      "from": "录像机",
+      "to": "錄影機",
+      "category": "科技與數位"
+    },
+    {
+      "from": "录像片",
+      "to": "錄影片",
+      "category": "科技與數位"
+    },
+    {
+      "from": "软件包",
+      "to": "套件",
+      "category": "科技與數位"
+    },
+    {
+      "from": "安装包",
+      "to": "安裝檔",
+      "category": "科技與數位"
+    },
+    {
+      "from": "解压",
+      "to": "解壓縮",
+      "category": "科技與數位"
+    },
+    {
+      "from": "另存为",
+      "to": "另存新檔",
+      "category": "科技與數位"
+    },
+    {
+      "from": "配置文件",
+      "to": "設定檔",
+      "category": "科技與數位"
+    },
+    {
+      "from": "请参阅配置文档",
+      "to": "請參閱設定文件",
+      "category": "科技與數位"
+    },
+    {
+      "from": "参阅配置文档",
+      "to": "參閱設定文件",
+      "category": "科技與數位"
+    },
+    {
+      "from": "阅读配置文档",
+      "to": "閱讀設定文件",
+      "category": "科技與數位"
+    },
+    {
+      "from": "配置变更",
+      "to": "設定變更",
+      "category": "科技與數位"
+    },
+    {
+      "from": "硬件配置",
+      "to": "硬體配置",
+      "category": "科技與數位"
+    },
+    {
+      "from": "首选项",
+      "to": "偏好設定",
+      "category": "科技與數位"
+    },
+    {
+      "from": "帮助文档",
+      "to": "說明文件",
+      "category": "科技與數位"
+    },
+    {
+      "from": "帮助菜单",
+      "to": "說明選單",
+      "category": "科技與數位"
+    },
+    {
+      "from": "公布于众",
+      "to": "公布於眾",
+      "category": "科技與數位"
+    },
+    {
+      "from": "郑重宣布",
+      "to": "鄭重宣布",
+      "category": "科技與數位"
+    },
+    {
+      "from": "屏保",
+      "to": "螢幕保護程式",
+      "category": "科技與數位"
+    },
+    {
+      "from": "群聊",
+      "to": "群組聊天",
+      "category": "科技與數位"
+    },
+    {
+      "from": "表情包",
+      "to": "貼圖包",
+      "category": "科技與數位"
+    },
+    {
+      "from": "应用一直闪退",
+      "to": "應用程式一直閃退",
+      "category": "科技與數位"
+    },
+    {
+      "from": "禁用此",
+      "to": "停用此",
+      "category": "科技與數位"
+    },
+    {
+      "from": "禁用该",
+      "to": "停用該",
+      "category": "科技與數位"
+    },
+    {
+      "from": "禁用功能",
+      "to": "停用功能",
+      "category": "科技與數位"
+    },
+    {
+      "from": "禁用账户",
+      "to": "停用帳戶",
+      "category": "科技與數位"
+    },
+    {
+      "from": "禁用账号",
+      "to": "停用帳號",
+      "category": "科技與數位"
+    },
+    {
+      "from": "禁用通知",
+      "to": "停用通知",
+      "category": "科技與數位"
+    },
+    {
+      "from": "禁用插件",
+      "to": "停用外掛",
+      "category": "科技與數位"
+    },
+    {
+      "from": "禁用扩展",
+      "to": "停用擴充套件",
+      "category": "科技與數位"
+    },
+    {
+      "from": "已禁用",
+      "to": "已停用",
+      "category": "科技與數位"
+    },
+    {
+      "from": "被禁用",
+      "to": "被停用",
+      "category": "科技與數位"
+    },
+    {
+      "from": "撤销操作",
+      "to": "復原操作",
+      "category": "科技與數位"
+    },
+    {
+      "from": "撤销更改",
+      "to": "復原變更",
+      "category": "科技與數位"
+    },
+    {
+      "from": "撤销修改",
+      "to": "復原修改",
+      "category": "科技與數位"
+    },
+    {
+      "from": "撤销输入",
+      "to": "復原輸入",
+      "category": "科技與數位"
+    },
+    {
+      "from": "撤销删除",
+      "to": "復原刪除",
+      "category": "科技與數位"
+    },
+    {
+      "from": "撤销上一步",
+      "to": "復原上一步",
+      "category": "科技與數位"
+    },
+    {
+      "from": "无法撤销",
+      "to": "無法復原",
+      "category": "科技與數位"
+    },
+    {
+      "from": "注销账户",
+      "to": "登出帳戶",
+      "category": "科技與數位"
+    },
+    {
+      "from": "注销账号",
+      "to": "登出帳號",
+      "category": "科技與數位"
+    },
+    {
+      "from": "注销登录",
+      "to": "登出",
+      "category": "科技與數位"
+    },
+    {
+      "from": "注销当前",
+      "to": "登出目前",
+      "category": "科技與數位"
+    },
+    {
+      "from": "确认注销",
+      "to": "確認登出",
+      "category": "科技與數位"
+    },
+    {
+      "from": "自动注销",
+      "to": "自動登出",
+      "category": "科技與數位"
+    },
+    {
+      "from": "返回值",
+      "to": "回傳值",
+      "category": "科技與數位"
+    },
+    {
+      "from": "保存文件",
+      "to": "儲存檔案",
+      "category": "科技與數位"
+    },
+    {
+      "from": "保存文档,然后关闭窗口",
+      "to": "儲存文件,然後關閉視窗",
+      "category": "科技與數位"
+    },
+    {
+      "from": "保存文档后关闭窗口",
+      "to": "儲存文件後關閉視窗",
+      "category": "科技與數位"
+    },
+    {
+      "from": "长期保存文档原件",
+      "to": "長期保存文件原件",
+      "category": "科技與數位"
+    },
+    {
+      "from": "保存文档的纸质原件",
+      "to": "保存文件的紙本原件",
+      "category": "科技與數位"
+    },
+    {
+      "from": "保存设置",
+      "to": "儲存設定",
+      "category": "科技與數位"
+    },
+    {
+      "from": "保存更改",
+      "to": "儲存變更",
+      "category": "科技與數位"
+    },
+    {
+      "from": "自动保存",
+      "to": "自動儲存",
+      "category": "科技與數位"
+    },
+    {
+      "from": "保存为",
+      "to": "儲存為",
+      "category": "科技與數位"
+    },
+    {
+      "from": "收藏夹",
+      "to": "我的最愛",
+      "category": "科技與數位"
+    },
+    {
+      "from": "添加到收藏",
+      "to": "加入我的最愛",
+      "category": "科技與數位"
+    },
+    {
+      "from": "新消息",
+      "to": "新訊息",
+      "category": "科技與數位"
+    },
+    {
+      "from": "发消息",
+      "to": "傳訊息",
+      "category": "科技與數位"
+    },
+    {
+      "from": "条消息",
+      "to": "則訊息",
+      "category": "科技與數位"
+    },
+    {
+      "from": "消息通知",
+      "to": "訊息通知",
+      "category": "科技與數位"
+    },
+    {
+      "from": "关注我们",
+      "to": "追蹤我們",
+      "category": "科技與數位"
+    },
+    {
+      "from": "取消关注",
+      "to": "取消追蹤",
+      "category": "科技與數位"
+    },
+    {
+      "from": "关注者",
+      "to": "追蹤者",
+      "category": "科技與數位"
+    },
+    {
+      "from": "默认设置",
+      "to": "預設設定",
+      "category": "科技與數位"
+    },
+    {
+      "from": "默认选项",
+      "to": "預設選項",
+      "category": "科技與數位"
+    },
+    {
+      "from": "默认情况",
+      "to": "預設情況",
+      "category": "科技與數位"
+    },
+    {
+      "from": "默认浏览器",
+      "to": "預設瀏覽器",
+      "category": "科技與數位"
+    },
+    {
+      "from": "默认参数",
+      "to": "預設參數",
+      "category": "科技與數位"
+    },
+    {
+      "from": "默认配置",
+      "to": "預設配置",
+      "category": "科技與數位"
+    },
+    {
+      "from": "默认开启",
+      "to": "預設開啟",
+      "category": "科技與數位"
+    },
+    {
+      "from": "默认关闭",
+      "to": "預設關閉",
+      "category": "科技與數位"
+    },
+    {
+      "from": "默认启用",
+      "to": "預設啟用",
+      "category": "科技與數位"
+    },
+    {
+      "from": "默认头像",
+      "to": "預設頭像",
+      "category": "科技與數位"
+    },
+    {
+      "from": "默认为",
+      "to": "預設為",
+      "category": "科技與數位"
+    },
+    {
+      "from": "联系方式",
+      "to": "聯絡方式",
+      "category": "科技與數位"
+    },
+    {
+      "from": "保持联系",
+      "to": "保持聯絡",
+      "category": "科技與數位"
+    },
+    {
+      "from": "互相联系",
+      "to": "互相聯絡",
+      "category": "科技與數位"
+    },
+    {
+      "from": "刷新页面",
+      "to": "重新整理頁面",
+      "category": "科技與數位"
+    },
+    {
+      "from": "自动刷新",
+      "to": "自動重新整理",
+      "category": "科技與數位"
+    },
+    {
+      "from": "刷新按钮",
+      "to": "重新整理按鈕",
+      "category": "科技與數位"
+    },
+    {
+      "from": "刷新率",
+      "to": "更新率",
+      "category": "科技與數位"
+    },
+    {
+      "from": "下拉刷新",
+      "to": "下拉重新整理",
+      "category": "科技與數位"
+    },
+    {
+      "from": "应收账款",
+      "to": "應收帳款",
+      "category": "商務與職場"
+    },
+    {
+      "from": "应付账款",
+      "to": "應付帳款",
+      "category": "商務與職場"
+    },
+    {
+      "from": "营销",
+      "to": "行銷",
+      "category": "商務與職場"
+    },
+    {
+      "from": "招聘",
+      "to": "招募",
+      "category": "商務與職場"
+    },
+    {
+      "from": "质量管理",
+      "to": "品質管理",
+      "category": "商務與職場"
+    },
+    {
+      "from": "产品质量",
+      "to": "產品品質",
+      "category": "商務與職場"
+    },
+    {
+      "from": "教学质量",
+      "to": "教學品質",
+      "category": "商務與職場"
+    },
+    {
+      "from": "服务质量",
+      "to": "服務品質",
+      "category": "商務與職場"
+    },
+    {
+      "from": "质量检测",
+      "to": "品質檢測",
+      "category": "商務與職場"
+    },
+    {
+      "from": "质量问题",
+      "to": "品質問題",
+      "category": "商務與職場"
+    },
+    {
+      "from": "质量控制",
+      "to": "品質管制",
+      "category": "商務與職場"
+    },
+    {
+      "from": "项目管理",
+      "to": "專案管理",
+      "category": "商務與職場"
+    },
+    {
+      "from": "开源项目",
+      "to": "開源專案",
+      "category": "商務與職場"
+    },
+    {
+      "from": "该项目",
+      "to": "該專案",
+      "category": "商務與職場"
+    },
+    {
+      "from": "项目计划",
+      "to": "專案計畫",
+      "category": "商務與職場"
+    },
+    {
+      "from": "项目进度",
+      "to": "專案進度",
+      "category": "商務與職場"
+    },
+    {
+      "from": "项目负责人",
+      "to": "專案負責人",
+      "category": "商務與職場"
+    },
+    {
+      "from": "发展战略",
+      "to": "發展策略",
+      "category": "商務與職場"
+    },
+    {
+      "from": "营销战略",
+      "to": "行銷策略",
+      "category": "商務與職場"
+    },
+    {
+      "from": "经营战略",
+      "to": "經營策略",
+      "category": "商務與職場"
+    },
+    {
+      "from": "战略规划",
+      "to": "策略規劃",
+      "category": "商務與職場"
+    },
+    {
+      "from": "战略合作",
+      "to": "策略合作",
+      "category": "商務與職場"
+    },
+    {
+      "from": "战略伙伴",
+      "to": "策略夥伴",
+      "category": "商務與職場"
+    },
+    {
+      "from": "战略目标",
+      "to": "策略目標",
+      "category": "商務與職場"
+    },
+    {
+      "from": "销售渠道",
+      "to": "銷售通路",
+      "category": "商務與職場"
+    },
+    {
+      "from": "分销渠道",
+      "to": "分銷通路",
+      "category": "商務與職場"
+    },
+    {
+      "from": "沟通渠道",
+      "to": "溝通管道",
+      "category": "商務與職場"
+    },
+    {
+      "from": "投诉渠道",
+      "to": "投訴管道",
+      "category": "商務與職場"
+    },
+    {
+      "from": "反馈渠道",
+      "to": "回饋管道",
+      "category": "商務與職場"
+    },
+    {
+      "from": "期权",
+      "to": "選擇權",
+      "category": "金融與財經"
+    },
+    {
+      "from": "股指",
+      "to": "股價指數",
+      "category": "金融與財經"
+    },
+    {
+      "from": "牛市",
+      "to": "多頭市場",
+      "category": "金融與財經"
+    },
+    {
+      "from": "熊市",
+      "to": "空頭市場",
+      "category": "金融與財經"
+    },
+    {
+      "from": "市盈率",
+      "to": "本益比",
+      "category": "金融與財經"
+    },
+    {
+      "from": "市净率",
+      "to": "股價淨值比",
+      "category": "金融與財經"
+    },
+    {
+      "from": "分红",
+      "to": "配息",
+      "category": "金融與財經"
+    },
+    {
+      "from": "增发",
+      "to": "增資",
+      "category": "金融與財經"
+    },
+    {
+      "from": "回购",
+      "to": "庫藏股買回",
+      "category": "金融與財經"
+    },
+    {
+      "from": "退市",
+      "to": "下市",
+      "category": "金融與財經"
+    },
+    {
+      "from": "信用贷",
+      "to": "信用貸款",
+      "category": "金融與財經"
+    },
+    {
+      "from": "按揭",
+      "to": "房貸",
+      "category": "金融與財經"
+    },
+    {
+      "from": "坏账",
+      "to": "呆帳",
+      "category": "金融與財經"
+    },
+    {
+      "from": "储蓄卡",
+      "to": "金融卡",
+      "category": "金融與財經"
+    },
+    {
+      "from": "网银",
+      "to": "網路銀行",
+      "category": "金融與財經"
+    },
+    {
+      "from": "手机银行",
+      "to": "行動銀行",
+      "category": "金融與財經"
+    },
+    {
+      "from": "转账",
+      "to": "轉帳",
+      "category": "金融與財經"
+    },
+    {
+      "from": "重疾险",
+      "to": "重大疾病險",
+      "category": "金融與財經"
+    },
+    {
+      "from": "财险",
+      "to": "財產險",
+      "category": "金融與財經"
+    },
+    {
+      "from": "免赔额",
+      "to": "自負額",
+      "category": "金融與財經"
+    },
+    {
+      "from": "投保人",
+      "to": "要保人",
+      "category": "金融與財經"
+    },
+    {
+      "from": "收益率",
+      "to": "報酬率",
+      "category": "金融與財經"
+    },
+    {
+      "from": "年化收益",
+      "to": "年化報酬",
+      "category": "金融與財經"
+    },
+    {
+      "from": "利润表",
+      "to": "損益表",
+      "category": "金融與財經"
+    },
+    {
+      "from": "通胀",
+      "to": "通膨",
+      "category": "金融與財經"
+    },
+    {
+      "from": "加息",
+      "to": "升息",
+      "category": "金融與財經"
+    },
+    {
+      "from": "降准",
+      "to": "降低準備率",
+      "category": "金融與財經"
+    },
+    {
+      "from": "加购",
+      "to": "加入購物車",
+      "category": "電商與購物"
+    },
+    {
+      "from": "尺码",
+      "to": "尺寸",
+      "category": "電商與購物"
+    },
+    {
+      "from": "预售",
+      "to": "預購",
+      "category": "電商與購物"
+    },
+    {
+      "from": "发货",
+      "to": "出貨",
+      "category": "電商與購物"
+    },
+    {
+      "from": "到付",
+      "to": "貨到付款",
+      "category": "電商與購物"
+    },
+    {
+      "from": "门店自提",
+      "to": "門市取貨",
+      "category": "電商與購物"
+    },
+    {
+      "from": "快递单号",
+      "to": "物流單號",
+      "category": "電商與購物"
+    },
+    {
+      "from": "物流信息",
+      "to": "物流資訊",
+      "category": "電商與購物"
+    },
+    {
+      "from": "在途",
+      "to": "運送中",
+      "category": "電商與購物"
+    },
+    {
+      "from": "派送中",
+      "to": "配送中",
+      "category": "電商與購物"
+    },
+    {
+      "from": "次日达",
+      "to": "隔日到",
+      "category": "電商與購物"
+    },
+    {
+      "from": "当日达",
+      "to": "當日到",
+      "category": "電商與購物"
+    },
+    {
+      "from": "送货上门",
+      "to": "送貨到府",
+      "category": "電商與購物"
+    },
+    {
+      "from": "支付方式",
+      "to": "付款方式",
+      "category": "電商與購物"
+    },
+    {
+      "from": "在线支付",
+      "to": "線上付款",
+      "category": "電商與購物"
+    },
+    {
+      "from": "信用卡支付",
+      "to": "信用卡付款",
+      "category": "電商與購物"
+    },
+    {
+      "from": "提现",
+      "to": "提領",
+      "category": "電商與購物"
+    },
+    {
+      "from": "订单号",
+      "to": "訂單編號",
+      "category": "電商與購物"
+    },
+    {
+      "from": "交易记录",
+      "to": "交易紀錄",
+      "category": "電商與購物"
+    },
+    {
+      "from": "扫码支付",
+      "to": "掃碼付款",
+      "category": "電商與購物"
+    },
+    {
+      "from": "代金券",
+      "to": "折價券",
+      "category": "電商與購物"
+    },
+    {
+      "from": "满减",
+      "to": "滿額折扣",
+      "category": "電商與購物"
+    },
+    {
+      "from": "拼团",
+      "to": "團購",
+      "category": "電商與購物"
+    },
+    {
+      "from": "返现",
+      "to": "回饋金",
+      "category": "電商與購物"
+    },
+    {
+      "from": "新人价",
+      "to": "新客價",
+      "category": "電商與購物"
+    },
+    {
+      "from": "首单",
+      "to": "首購",
+      "category": "電商與購物"
+    },
+    {
+      "from": "大促",
+      "to": "大促銷",
+      "category": "電商與購物"
+    },
+    {
+      "from": "在线客服",
+      "to": "線上客服",
+      "category": "電商與購物"
+    },
+    {
+      "from": "七天无理由",
+      "to": "七天鑑賞期",
+      "category": "電商與購物"
+    },
+    {
+      "from": "质保",
+      "to": "保固",
+      "category": "電商與購物"
+    },
+    {
+      "from": "保修",
+      "to": "保固",
+      "category": "電商與購物"
+    },
+    {
+      "from": "保修期",
+      "to": "保固期",
+      "category": "電商與購物"
+    },
+    {
+      "from": "追评",
+      "to": "追加評價",
+      "category": "電商與購物"
+    },
+    {
+      "from": "本科生",
+      "to": "大學生",
+      "category": "教育與學術"
+    },
+    {
+      "from": "大专生",
+      "to": "專科生",
+      "category": "教育與學術"
+    },
+    {
+      "from": "应届生",
+      "to": "應屆畢業生",
+      "category": "教育與學術"
+    },
+    {
+      "from": "往届生",
+      "to": "往屆畢業生",
+      "category": "教育與學術"
+    },
+    {
+      "from": "公共课",
+      "to": "共同科目",
+      "category": "教育與學術"
+    },
+    {
+      "from": "专业课",
+      "to": "專業科目",
+      "category": "教育與學術"
+    },
+    {
+      "from": "期中考试",
+      "to": "期中考",
+      "category": "教育與學術"
+    },
+    {
+      "from": "期末考试",
+      "to": "期末考",
+      "category": "教育與學術"
+    },
+    {
+      "from": "挂科",
+      "to": "被當",
+      "category": "教育與學術"
+    },
+    {
+      "from": "绩点",
+      "to": "GPA",
+      "category": "教育與學術"
+    },
+    {
+      "from": "论文答辩",
+      "to": "論文口試",
+      "category": "教育與學術"
+    },
+    {
+      "from": "毕业答辩",
+      "to": "畢業口試",
+      "category": "教育與學術"
+    },
+    {
+      "from": "文献综述",
+      "to": "文獻回顧",
+      "category": "教育與學術"
+    },
+    {
+      "from": "关键词",
+      "to": "關鍵字",
+      "category": "教育與學術"
+    },
+    {
+      "from": "高校",
+      "to": "大專院校",
+      "category": "教育與學術"
+    },
+    {
+      "from": "国际生",
+      "to": "國際學生",
+      "category": "教育與學術"
+    },
+    {
+      "from": "班主任",
+      "to": "導師",
+      "category": "教育與學術"
+    },
+    {
+      "from": "学生处",
+      "to": "學務處",
+      "category": "教育與學術"
+    },
+    {
+      "from": "招生办",
+      "to": "招生處",
+      "category": "教育與學術"
+    },
+    {
+      "from": "艾滋",
+      "to": "愛滋",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "血常规",
+      "to": "血液常規",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "尿常规",
+      "to": "尿液常規",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "体检",
+      "to": "健康檢查",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "活检",
+      "to": "切片檢查",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "内窥镜",
+      "to": "內視鏡",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "筛查",
+      "to": "篩檢",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "输液",
+      "to": "點滴",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "靶向治疗",
+      "to": "標靶治療",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "康复治疗",
+      "to": "復健治療",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "理疗",
+      "to": "復健",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "降糖药",
+      "to": "降血糖藥",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "降脂药",
+      "to": "降血脂藥",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "吊针",
+      "to": "吊點滴",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "棉签",
+      "to": "棉花棒",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "血糖仪",
+      "to": "血糖機",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "呼吸机",
+      "to": "呼吸器",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "心脏起搏器",
+      "to": "心臟節律器",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "假肢",
+      "to": "義肢",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "重症监护",
+      "to": "加護病房",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "ICU",
+      "to": "加護病房",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "药房",
+      "to": "藥局",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "心内科",
+      "to": "心臟內科",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "心外科",
+      "to": "心臟外科",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "呼吸科",
+      "to": "胸腔科",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "消化科",
+      "to": "腸胃科",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "肾内科",
+      "to": "腎臟內科",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "口腔科",
+      "to": "牙科",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "风湿科",
+      "to": "風濕科",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "主治医生",
+      "to": "主治醫師",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "实习医生",
+      "to": "實習醫師",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "脑卒中",
+      "to": "腦中風",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "老年痴呆",
+      "to": "失智症",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "帕金森",
+      "to": "帕金森氏症",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "哮喘",
+      "to": "氣喘",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "复诊",
+      "to": "復診",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "医保",
+      "to": "健保",
+      "category": "醫療與健康"
+    },
+    {
+      "from": "商业秘密",
+      "to": "營業秘密",
+      "category": "法律與政經"
+    },
+    {
+      "from": "知识产权保护",
+      "to": "智慧財產權保護",
+      "category": "法律與政經"
+    },
+    {
+      "from": "许可协议",
+      "to": "授權協議",
+      "category": "法律與政經"
+    },
+    {
+      "from": "独占许可",
+      "to": "專屬授權",
+      "category": "法律與政經"
+    },
+    {
+      "from": "非独占许可",
+      "to": "非專屬授權",
+      "category": "法律與政經"
+    },
+    {
+      "from": "合同法",
+      "to": "契約法",
+      "category": "法律與政經"
+    },
+    {
+      "from": "合同条款",
+      "to": "合約條款",
+      "category": "法律與政經"
+    },
+    {
+      "from": "格式条款",
+      "to": "定型化條款",
+      "category": "法律與政經"
+    },
+    {
+      "from": "解除合同",
+      "to": "解除合約",
+      "category": "法律與政經"
+    },
+    {
+      "from": "终止合同",
+      "to": "終止合約",
+      "category": "法律與政經"
+    },
+    {
+      "from": "有效期",
+      "to": "有效期間",
+      "category": "法律與政經"
+    },
+    {
+      "from": "检察院",
+      "to": "檢察署",
+      "category": "法律與政經"
+    },
+    {
+      "from": "证人证言",
+      "to": "證人證詞",
+      "category": "法律與政經"
+    },
+    {
+      "from": "取保候审",
+      "to": "交保候審",
+      "category": "法律與政經"
+    },
+    {
+      "from": "注册资本",
+      "to": "資本額",
+      "category": "法律與政經"
+    },
+    {
+      "from": "实缴资本",
+      "to": "實收資本",
+      "category": "法律與政經"
+    },
+    {
+      "from": "法定代表人",
+      "to": "法定代理人",
+      "category": "法律與政經"
+    },
+    {
+      "from": "工商登记",
+      "to": "公司登記",
+      "category": "法律與政經"
+    },
+    {
+      "from": "劳动法",
+      "to": "勞動基準法",
+      "category": "法律與政經"
+    },
+    {
+      "from": "劳动合同",
+      "to": "勞動契約",
+      "category": "法律與政經"
+    },
+    {
+      "from": "雇员",
+      "to": "雇員",
+      "category": "法律與政經"
+    },
+    {
+      "from": "劳动者",
+      "to": "勞工",
+      "category": "法律與政經"
+    },
+    {
+      "from": "用人单位",
+      "to": "雇主",
+      "category": "法律與政經"
+    },
+    {
+      "from": "养老保险",
+      "to": "勞保",
+      "category": "法律與政經"
+    },
+    {
+      "from": "医疗保险",
+      "to": "健保",
+      "category": "法律與政經"
+    },
+    {
+      "from": "工伤保险",
+      "to": "職災保險",
+      "category": "法律與政經"
+    },
+    {
+      "from": "遣散费",
+      "to": "資遣費",
+      "category": "法律與政經"
+    },
+    {
+      "from": "劳动仲裁",
+      "to": "勞資調解",
+      "category": "法律與政經"
+    },
+    {
+      "from": "劳动争议",
+      "to": "勞資爭議",
+      "category": "法律與政經"
+    },
+    {
+      "from": "行政处罚",
+      "to": "行政處分",
+      "category": "法律與政經"
+    },
+    {
+      "from": "利比里亚",
+      "to": "賴比瑞亞",
+      "category": "地理與地名"
+    },
+    {
+      "from": "马里共和国",
+      "to": "馬利共和國",
+      "category": "地理與地名"
+    },
+    {
+      "from": "毛里塔尼亚",
+      "to": "茅利塔尼亞",
+      "category": "地理與地名"
+    },
+    {
+      "from": "索马里",
+      "to": "索馬利亞",
+      "category": "地理與地名"
+    },
+    {
+      "from": "吉布提",
+      "to": "吉布地",
+      "category": "地理與地名"
+    },
+    {
+      "from": "吉尔吉斯斯坦",
+      "to": "吉爾吉斯",
+      "category": "地理與地名"
+    },
+    {
+      "from": "孟加拉国",
+      "to": "孟加拉",
+      "category": "地理與地名"
+    },
+    {
+      "from": "汤加",
+      "to": "東加",
+      "category": "地理與地名"
+    },
+    {
+      "from": "苏里南",
+      "to": "蘇利南",
+      "category": "地理與地名"
+    },
+    {
+      "from": "悉尼",
+      "to": "雪梨",
+      "category": "地理與地名"
+    },
+    {
+      "from": "迪拜",
+      "to": "杜拜",
+      "category": "地理與地名"
+    },
+    {
+      "from": "伊斯坦布尔",
+      "to": "伊斯坦堡",
+      "category": "地理與地名"
+    },
+    {
+      "from": "巴塞罗那",
+      "to": "巴塞隆納",
+      "category": "地理與地名"
+    },
+    {
+      "from": "佛罗伦萨",
+      "to": "佛羅倫斯",
+      "category": "地理與地名"
+    },
+    {
+      "from": "蒙特利尔",
+      "to": "蒙特婁",
+      "category": "地理與地名"
+    },
+    {
+      "from": "休斯敦",
+      "to": "休士頓",
+      "category": "地理與地名"
+    },
+    {
+      "from": "圣地亚哥",
+      "to": "聖地牙哥",
+      "category": "地理與地名"
+    },
+    {
+      "from": "开普敦",
+      "to": "乾普敦",
+      "category": "地理與地名"
+    },
+    {
+      "from": "约翰内斯堡",
+      "to": "約翰尼斯堡",
+      "category": "地理與地名"
+    },
+    {
+      "from": "内罗毕",
+      "to": "奈洛比",
+      "category": "地理與地名"
+    },
+    {
+      "from": "埃菲尔铁塔",
+      "to": "艾菲爾鐵塔",
+      "category": "地理與地名"
+    },
+    {
+      "from": "卢浮宫",
+      "to": "羅浮宮",
+      "category": "地理與地名"
+    },
+    {
+      "from": "大本钟",
+      "to": "乕笨鐘",
+      "category": "地理與地名"
+    },
+    {
+      "from": "悉尼歌剧院",
+      "to": "雪梨歌劇院",
+      "category": "地理與地名"
+    },
+    {
+      "from": "珠穆朗玛峰",
+      "to": "乍母朗瑪峰",
+      "category": "地理與地名"
+    },
+    {
+      "from": "满级",
+      "to": "滿等",
+      "category": "影音與遊戲"
+    },
+    {
+      "from": "暴击",
+      "to": "爆擊",
+      "category": "影音與遊戲"
+    },
+    {
+      "from": "精英怪",
+      "to": "菁英怪",
+      "category": "影音與遊戲"
+    },
+    {
+      "from": "匹配赛",
+      "to": "配對賽",
+      "category": "影音與遊戲"
+    },
+    {
+      "from": "防守塔",
+      "to": "防禦塔",
+      "category": "影音與遊戲"
+    },
+    {
+      "from": "眩晕",
+      "to": "暈眩",
+      "category": "影音與遊戲"
+    },
+    {
+      "from": "弹夹",
+      "to": "彈匣",
+      "category": "影音與遊戲"
+    },
+    {
+      "from": "私聊",
+      "to": "私訊",
+      "category": "影音與遊戲"
+    },
+    {
+      "from": "碾压",
+      "to": "輾壓",
+      "category": "影音與遊戲"
+    },
+    {
+      "from": "0字节",
+      "to": "0位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "1字节",
+      "to": "1位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "2字节",
+      "to": "2位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "3D打印",
+      "to": "3D列印",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "3字节",
+      "to": "3位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "4字节",
+      "to": "4位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "5字节",
+      "to": "5位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "6字节",
+      "to": "6位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "7字节",
+      "to": "7位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "8字节",
+      "to": "8位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "9字节",
+      "to": "9位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "IP地址",
+      "to": "IP位址",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "一字节",
+      "to": "一位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "七字节",
+      "to": "七位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "三字节",
+      "to": "三位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "达累斯萨拉姆",
+      "to": "三蘭港",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "达累斯萨拉姆港",
+      "to": "三蘭港",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "上落客",
+      "to": "上下客",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "卑詩省",
+      "to": "不列顛哥倫比亞省",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "不來梅",
+      "to": "不萊梅",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "九字节",
+      "to": "九位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "二字节",
+      "to": "二位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "五字节",
+      "to": "五位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "阿斯旺",
+      "to": "亞斯文",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "亚里士多德",
+      "to": "亞里斯多德",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "亞里士多德",
+      "to": "亞里斯多德",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "人机交互",
+      "to": "人機互動",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "行人路",
+      "to": "人行道",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "石勒苏益格",
+      "to": "什勒斯維希",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "伊斯兰堡",
+      "to": "伊斯蘭瑪巴德",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "伊丽莎白",
+      "to": "伊莉莎白",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "伊利沙伯二世",
+      "to": "伊莉莎白二世",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "俯卧撑",
+      "to": "伏地挺身",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "掌上壓",
+      "to": "伏地挺身",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "伯明翰",
+      "to": "伯明罕",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "服务器里",
+      "to": "伺服器裡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "字节码",
+      "to": "位元組碼",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "避孕套",
+      "to": "保險套",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "个字节",
+      "to": "個位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "傅里叶",
+      "to": "傅立葉",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "亿字节",
+      "to": "億位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "兆字节",
+      "to": "兆位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "开普勒",
+      "to": "克卜勒",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "克里斯托弗",
+      "to": "克里斯多福",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "八字节",
+      "to": "八位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "公共交通",
+      "to": "公共運輸",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "六字节",
+      "to": "六位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "凯瑟琳",
+      "to": "凱薩琳",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "嘉芙蓮",
+      "to": "凱薩琳",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "前波美拉尼亚",
+      "to": "前波莫瑞",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "加拉帕戈斯",
+      "to": "加拉巴哥",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "加泰罗尼亚",
+      "to": "加泰隆尼亞",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "加沙地带",
+      "to": "加薩走廊",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "包豪斯",
+      "to": "包浩斯",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "局域网络",
+      "to": "區域網路",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "千字节",
+      "to": "千位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "南斯拉夫联盟共和国",
+      "to": "南斯拉夫聯邦共和國",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "南希·佩洛西",
+      "to": "南西·裴洛西",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "蘭茜·佩洛西",
+      "to": "南西·裴洛西",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "加拉加斯",
+      "to": "卡拉卡斯",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "卡斯特罗",
+      "to": "卡斯楚",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "源代码里",
+      "to": "原始碼裡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "圆珠笔",
+      "to": "原子筆",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "可卡因",
+      "to": "古柯鹼",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "史丹福大學",
+      "to": "史丹佛大學",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "斯坦福大学",
+      "to": "史丹佛大學",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "斯皮尔伯格",
+      "to": "史匹柏",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "斯特劳斯",
+      "to": "史特勞斯",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "斯蒂芬",
+      "to": "史蒂芬",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "史太林",
+      "to": "史達林",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "斯大林",
+      "to": "史達林",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "斯科普里",
+      "to": "史高比耶",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "士碌架",
+      "to": "司諾克",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "斯诺克",
+      "to": "司諾克",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "吉字节",
+      "to": "吉位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "乞力馬札羅",
+      "to": "吉力馬札羅",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "乞力马扎罗",
+      "to": "吉力馬札羅",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "哈梅內伊",
+      "to": "哈米尼",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "哥特式",
+      "to": "哥德式",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "唐纳德·特朗普",
+      "to": "唐納·川普",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "當勞·特朗普",
+      "to": "唐納·川普",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "當奴·特朗普",
+      "to": "唐納·川普",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "卡拉奇",
+      "to": "喀拉蚩",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "乔治·奥威尔",
+      "to": "喬治·歐威爾",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "单字节",
+      "to": "單位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "单反相机",
+      "to": "單眼相機",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "單鏡反光機",
+      "to": "單眼相機",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "四字节",
+      "to": "四位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "图卢兹",
+      "to": "土魯斯",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "戛纳",
+      "to": "坎城",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "堪培拉",
+      "to": "坎培拉",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "尧字节",
+      "to": "堯位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "萨拉热窝",
+      "to": "塞拉耶佛",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "塞尔维亚和黑山",
+      "to": "塞爾維亞與蒙特內哥羅",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "塞维利亚",
+      "to": "塞維亞",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "亚克力",
+      "to": "壓克力",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "亞加力",
+      "to": "壓克力",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "多美和普林西比",
+      "to": "多美普林西比",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "塔希提",
+      "to": "大溪地",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "共和联邦",
+      "to": "大英國協",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "英联邦",
+      "to": "大英國協",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "太字节",
+      "to": "太位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "太空飛行員",
+      "to": "太空人",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "宇航员",
+      "to": "太空人",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "穿梭機",
+      "to": "太空梭",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "宇航服",
+      "to": "太空衣",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "航天器",
+      "to": "太空飛行器",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "內比都",
+      "to": "奈比多",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "納秒",
+      "to": "奈秒",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "奥塞梯",
+      "to": "奧塞提亞",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "奥拉夫·朔尔茨",
+      "to": "奧拉夫·蕭茲",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "荷里活",
+      "to": "好萊塢",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "威廉姆斯",
+      "to": "威廉士",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "威斯特法伦",
+      "to": "威斯伐倫",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "威士顿康星",
+      "to": "威斯康辛",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "威尔士",
+      "to": "威爾斯",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "魏玛",
+      "to": "威瑪",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "西部数据",
+      "to": "威騰電子",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "孟德爾遜",
+      "to": "孟德爾頌",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "安哈尔特",
+      "to": "安哈特",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "安提瓜",
+      "to": "安地卡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "宿务",
+      "to": "宿霧",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "老挝保护国",
+      "to": "寮保護國",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "老挝语",
+      "to": "寮語",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "波里活",
+      "to": "寶萊塢",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "高峰时段",
+      "to": "尖峰時段",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "高峰时间",
+      "to": "尖峰時間",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "桑給巴爾",
+      "to": "尚吉巴",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "尼克松",
+      "to": "尼克森",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "雅马哈",
+      "to": "山葉",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "巴厘",
+      "to": "峇里",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "特朗普",
+      "to": "川普",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "机床",
+      "to": "工具機",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "珍寶客機",
+      "to": "巨無霸客機",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "发达国家",
+      "to": "已開發國家",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "巴列維",
+      "to": "巴勒維",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "巴塞隆拿",
+      "to": "巴塞隆納",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "巴士拉",
+      "to": "巴斯拉",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "布拉迪斯拉发",
+      "to": "布拉提斯拉瓦",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "勃兰登堡",
+      "to": "布蘭登堡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "布里斯托尔",
+      "to": "布里斯托",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "布隆方丹",
+      "to": "布隆泉",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "希拉莉",
+      "to": "希拉蕊",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "希拉里",
+      "to": "希拉蕊",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "希特拉",
+      "to": "希特勒",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "残奥委会",
+      "to": "帕委會",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "残疾人奥林匹克",
+      "to": "帕拉林匹克",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "残奥",
+      "to": "帕運",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "巴尔米拉环礁",
+      "to": "帕邁拉環礁",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "账务里",
+      "to": "帳務裡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "账单里",
+      "to": "帳單裡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "账户里",
+      "to": "帳戶裡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "账本里",
+      "to": "帳本裡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "账号里",
+      "to": "帳號裡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "干着急",
+      "to": "干著急",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "畿內亞",
+      "to": "幾內亞",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "比利牛斯",
+      "to": "庇里牛斯",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "库尔德人",
+      "to": "庫德人",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "库尔德斯坦",
+      "to": "庫德斯坦",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "库尔德族",
+      "to": "庫德族",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "库尔德语",
+      "to": "庫德語",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "约翰斯顿岛",
+      "to": "強斯頓環礁",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "形而上学",
+      "to": "形上學",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "得克萨斯",
+      "to": "德克薩斯",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "德累斯頓",
+      "to": "德勒斯登",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "德里达",
+      "to": "德希達",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "文翠珊",
+      "to": "德蕾莎·梅伊",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "特蕾莎·梅",
+      "to": "德蕾莎·梅伊",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "恩賈梅納",
+      "to": "恩加美納",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "情景喜剧",
+      "to": "情境喜劇",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "處境喜劇",
+      "to": "情境喜劇",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "愛德文",
+      "to": "愛德溫",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "爱德华州",
+      "to": "愛達荷州",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "应用程序里",
+      "to": "應用程式裡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "戈尔巴乔夫",
+      "to": "戈巴契夫",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "戈巴卓夫",
+      "to": "戈巴契夫",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "披头士",
+      "to": "披頭四",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "拍字节",
+      "to": "拍位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "推杆",
+      "to": "推桿",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "第比利斯",
+      "to": "提比里西",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "挥杆",
+      "to": "揮桿",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "够不着",
+      "to": "搆不著",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "搜索引擎",
+      "to": "搜尋引擎",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "搜索引擎里",
+      "to": "搜尋引擎裡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "摩加迪沙",
+      "to": "摩加迪休",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "莫士比港",
+      "to": "摩斯比港",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "莫尔斯比港",
+      "to": "摩斯比港",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "阿拉伯撒哈拉",
+      "to": "撒拉威阿拉伯",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "台球",
+      "to": "撞球",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "数字化",
+      "to": "數位化",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "數碼化",
+      "to": "數位化",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "数字平台",
+      "to": "數位平台",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "數碼平台",
+      "to": "數位平台",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "数字技术",
+      "to": "數位技術",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "數碼技術",
+      "to": "數位技術",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "数字照相机",
+      "to": "數位照相機",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "数码照相机",
+      "to": "數位照相機",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "数码相机",
+      "to": "數位相機",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "数字信号",
+      "to": "數位訊號",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "數碼訊號",
+      "to": "數位訊號",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "数字电视",
+      "to": "數位電視",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "數碼電視",
+      "to": "數位電視",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "数字音乐",
+      "to": "數位音樂",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "數碼音樂",
+      "to": "數位音樂",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "調制解調器",
+      "to": "數據機",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "斯堪的納維亞",
+      "to": "斯堪地那維亞",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "施罗德",
+      "to": "施洛德",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "太阳微系统",
+      "to": "昇陽電腦",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "太陽電腦",
+      "to": "昇陽電腦",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "普京",
+      "to": "普丁",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "比勒陀利",
+      "to": "普利托利",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "普利策",
+      "to": "普利茲",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "普利策奖",
+      "to": "普立茲獎",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "芯片里",
+      "to": "晶片裡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "智能卡",
+      "to": "智慧卡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "智能手机里",
+      "to": "智慧型手機裡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "智能电话",
+      "to": "智慧型電話",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "智能机器人",
+      "to": "智慧機器人",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "智能機械人",
+      "to": "智慧機器人",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "萌島",
+      "to": "曼島",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "马恩岛",
+      "to": "曼島",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "最不发达国家",
+      "to": "最低度開發國家",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "木杆",
+      "to": "木桿",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "尾班車",
+      "to": "末班車",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "列奥纳多",
+      "to": "李奧納多",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "杜塞尔多夫",
+      "to": "杜塞道夫",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "汤加王国",
+      "to": "東加王國",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "东盟",
+      "to": "東協",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "亚细安",
+      "to": "東協",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "东南亚国家联盟",
+      "to": "東南亞國家協會",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "柏林墙",
+      "to": "柏林圍牆",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "克林頓",
+      "to": "柯林頓",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "戴卓爾",
+      "to": "柴契爾",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "撒切尔",
+      "to": "柴契爾",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "格仔",
+      "to": "格子",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "格林納丁斯",
+      "to": "格瑞那丁",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "桃金娘",
+      "to": "桃金孃",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "桌上電腦",
+      "to": "桌上型電腦",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "桌面電腦",
+      "to": "桌上型電腦",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "乒乓球",
+      "to": "桌球",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "杆弟",
+      "to": "桿弟",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "杆身",
+      "to": "桿身",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "杆头",
+      "to": "桿頭",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "梵高",
+      "to": "梵谷",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "桑巴舞",
+      "to": "森巴舞",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "枪支",
+      "to": "槍枝",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "標準杆",
+      "to": "標準桿",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "毛里裘斯",
+      "to": "模里西斯",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "樸茨茅夫",
+      "to": "樸茨茅斯",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "機械人",
+      "to": "機器人",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "電單車",
+      "to": "機車",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "圣佩德罗苏拉",
+      "to": "汕埠",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "沙地阿拉伯",
+      "to": "沙烏地阿拉伯",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "波斯尼亚",
+      "to": "波士尼亞",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "波斯尼亚和黑塞哥维那",
+      "to": "波士尼亞與赫塞哥維納",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "博索納羅",
+      "to": "波索納洛",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "波黑",
+      "to": "波赫",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "帕特里克",
+      "to": "派屈克",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "海洛英",
+      "to": "海洛因",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "侯賽因",
+      "to": "海珊",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "温得和克",
+      "to": "溫荷克",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "满杆",
+      "to": "滿桿",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "泽字节",
+      "to": "澤位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "泽连斯基",
+      "to": "澤倫斯基",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "乌戈·查韦斯",
+      "to": "烏戈·查維茲",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "乌冬面",
+      "to": "烏龍麵",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "牟利性組織",
+      "to": "營利性組織",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "牟利組織",
+      "to": "營利組織",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "版权信息",
+      "to": "版權資訊",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "疯牛病",
+      "to": "狂牛症",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "瘋牛症",
+      "to": "狂牛症",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "鐵托",
+      "to": "狄托",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "独联体",
+      "to": "獨立國協",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "独立国家联合体",
+      "to": "獨立國家國協",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "多民族玻利維亞國",
+      "to": "玻利維亞多民族國",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "波利尼西亚",
+      "to": "玻里尼西亞",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "本傑明",
+      "to": "班傑明",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "本雅明·内塔尼亚胡",
+      "to": "班傑明·納坦雅胡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "班傑明·內塔尼亞胡",
+      "to": "班傑明·納坦雅胡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "球童",
+      "to": "球僮",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "球杆",
+      "to": "球桿",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "理查德",
+      "to": "理察",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "卢塞恩",
+      "to": "琉森",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "麥當娜",
+      "to": "瑪丹娜",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "巴伦西亚",
+      "to": "瓦倫西亞",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "華倫西亞",
+      "to": "瓦倫西亞",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "肯尼迪",
+      "to": "甘迺迪",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "神根公",
+      "to": "申根公",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "神根區",
+      "to": "申根區",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "神根協",
+      "to": "申根協",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "神根國",
+      "to": "申根國",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "神根簽",
+      "to": "申根簽",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "留尼汪",
+      "to": "留尼旺",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "毕加索",
+      "to": "畢卡索",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "综合征",
+      "to": "症候群",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "徵狀",
+      "to": "症狀",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "勃朗宁",
+      "to": "白朗寧",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "百字节",
+      "to": "百位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "百慕大",
+      "to": "百慕達",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "彼思動畫",
+      "to": "皮克斯動畫",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "真人騷",
+      "to": "真人秀",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "硬盘里",
+      "to": "硬碟裡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "福尔马林",
+      "to": "福馬林",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "空中客车",
+      "to": "空中巴士",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "空气质量",
+      "to": "空氣品質",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "空氣質素",
+      "to": "空氣品質",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "突尼斯共和",
+      "to": "突尼西亞共和",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "绑紧跳",
+      "to": "笨豬跳",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "蹦极跳",
+      "to": "笨豬跳",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "纽黑文",
+      "to": "紐哈芬",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "新奥尔良",
+      "to": "紐奧良",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "索尔仁尼琴",
+      "to": "索忍尼辛",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "索贊尼辛",
+      "to": "索忍尼辛",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "索馬里蘭",
+      "to": "索馬利蘭",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "索马里兰",
+      "to": "索馬利蘭",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "維爾京群島",
+      "to": "維京群島",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "維珍尼亞",
+      "to": "維吉尼亞",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "维特根斯坦",
+      "to": "維根斯坦",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "網絡劇",
+      "to": "網路劇",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "網絡平台",
+      "to": "網路平台",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "網絡遊戲",
+      "to": "網路遊戲",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "因特网",
+      "to": "網際網路",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "卢瓦尔河",
+      "to": "羅亞爾河",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "樂行童軍",
+      "to": "羅浮童軍",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "意大利面临",
+      "to": "義大利面臨",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "意大利面",
+      "to": "義大利麵",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "意裔",
+      "to": "義裔",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "昂山素姬",
+      "to": "翁山蘇姬",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "昂山素季",
+      "to": "翁山蘇姬",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "聖吉斯納域斯",
+      "to": "聖克里斯多福及尼維斯",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "聖佐治",
+      "to": "聖喬治",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "圣迭戈",
+      "to": "聖地牙哥",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "厄尔尼诺",
+      "to": "聖嬰",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "圣赫勒拿",
+      "to": "聖赫倫那",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "自由泳",
+      "to": "自由式",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "三藩市",
+      "to": "舊金山",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "艾字节",
+      "to": "艾位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "艾森豪威尔",
+      "to": "艾森豪",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "埃菲尔",
+      "to": "艾菲爾",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "阿里埃勒·沙龍",
+      "to": "艾里爾·夏隆",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "帕塔亚",
+      "to": "芭達亞",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "黎克特制",
+      "to": "芮氏",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "里氏0",
+      "to": "芮氏0",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "里氏1",
+      "to": "芮氏1",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "里氏2",
+      "to": "芮氏2",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "里氏3",
+      "to": "芮氏3",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "里氏4",
+      "to": "芮氏4",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "里氏5",
+      "to": "芮氏5",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "里氏6",
+      "to": "芮氏6",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "里氏7",
+      "to": "芮氏7",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "里氏8",
+      "to": "芮氏8",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "里氏9",
+      "to": "芮氏9",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "里氏地震规模",
+      "to": "芮氏地震規模",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "里氏规模",
+      "to": "芮氏規模",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "里氏震级",
+      "to": "芮氏規模",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "当且仅当",
+      "to": "若且唯若",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "味美思",
+      "to": "苦艾酒",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "霍尼亚拉",
+      "to": "荷尼阿拉",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "霍尔木兹",
+      "to": "荷莫茲",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "瓦文萨",
+      "to": "華勒沙",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "華里沙",
+      "to": "華勒沙",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "万字节",
+      "to": "萬位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "叶利欽",
+      "to": "葉爾欽",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "埃里温",
+      "to": "葉里溫",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "埃里溫",
+      "to": "葉里溫",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "格林美獎",
+      "to": "葛萊美獎",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "格莱美奖",
+      "to": "葛萊美獎",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "黑山共和国",
+      "to": "蒙特內哥羅共和國",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "普密蓬",
+      "to": "蒲美蓬",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "基地组织",
+      "to": "蓋達組織",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "阿爾蓋達組織",
+      "to": "蓋達組織",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "蕭士達高維契",
+      "to": "蕭士塔高維奇",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "薛定谔",
+      "to": "薛丁格",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "扎伊尔",
+      "to": "薩伊",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "素檀",
+      "to": "蘇丹",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "浮罗交怡",
+      "to": "蘭卡威",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "洛丽塔",
+      "to": "蘿莉塔",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "虚拟现实",
+      "to": "虛擬實境",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "熒光",
+      "to": "螢光",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "荧屏",
+      "to": "螢屏",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "屏幕里",
+      "to": "螢幕裡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "流動作業系統",
+      "to": "行動作業系統",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "移动操作系统",
+      "to": "行動作業系統",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "流動應用程式",
+      "to": "行動應用程式",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "移动应用程序",
+      "to": "行動應用程式",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "移动应用程序里",
+      "to": "行動應用程式裡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "流動支付",
+      "to": "行動支付",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "移动支付",
+      "to": "行動支付",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "流動網絡",
+      "to": "行動網路",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "流動互聯網",
+      "to": "行動網際網路",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "移动互联网",
+      "to": "行動網際網路",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "流動裝置",
+      "to": "行動裝置",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "移动设备",
+      "to": "行動裝置",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "流動電話",
+      "to": "行動電話",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "佩洛西",
+      "to": "裴洛西",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "克隆人",
+      "to": "複製人",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "国际象棋",
+      "to": "西洋棋",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "赫梯",
+      "to": "西臺",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "解像度",
+      "to": "解析度",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "约翰逊",
+      "to": "詹森",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "努瓦克肖特",
+      "to": "諾克少",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "诺曼底",
+      "to": "諾曼第",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "碧咸",
+      "to": "貝克漢",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "貝寧共和國",
+      "to": "貝南共和國",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "貝爾格萊德",
+      "to": "貝爾格勒",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "首席财务官",
+      "to": "財務長",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "集装箱",
+      "to": "貨櫃",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "数据库里",
+      "to": "資料庫裡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "信息时代",
+      "to": "資訊時代",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "乔布斯",
+      "to": "賈伯斯",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "本·拉登",
+      "to": "賓·拉登",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "宾西法尼亚",
+      "to": "賓夕法尼亞",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "本拉登",
+      "to": "賓拉登",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "赫丘勒·波洛",
+      "to": "赫丘勒·白羅",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "赫鲁晓夫",
+      "to": "赫魯雪夫",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "超級碗",
+      "to": "超級盃",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "切尔诺贝利",
+      "to": "車諾比",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "切爾諾貝爾",
+      "to": "車諾比",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "软件里",
+      "to": "軟體裡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "德特里克堡",
+      "to": "迪特里克堡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "径启",
+      "to": "逕啟",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "径寄",
+      "to": "逕寄",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "径庭",
+      "to": "逕庭",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "径往",
+      "to": "逕往",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "径迎",
+      "to": "逕迎",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "链接里",
+      "to": "連結裡",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "道琼斯",
+      "to": "道瓊",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "达·芬奇",
+      "to": "達·文西",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "达芬奇",
+      "to": "達文西",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "丘吉尔",
+      "to": "邱吉爾",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "多普勒",
+      "to": "都卜勒",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "里士满",
+      "to": "里奇蒙",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "金沙萨",
+      "to": "金夏沙",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "健力士世界",
+      "to": "金氏世界",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "吉尼斯世界",
+      "to": "金氏世界",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "煉金",
+      "to": "鍊金",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "鍛煉",
+      "to": "鍛鍊",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "鐵杆",
+      "to": "鐵桿",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "泰坦尼克号",
+      "to": "鐵達尼號",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "发展中国家",
+      "to": "開發中國家",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "阿布扎比",
+      "to": "阿布達比",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "亚拉巴马",
+      "to": "阿拉巴馬",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "阿士匹靈",
+      "to": "阿斯匹靈",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "阿联酋",
+      "to": "阿聯",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "亚的斯亚贝巴",
+      "to": "阿迪斯阿貝巴",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "罗纳德·里根",
+      "to": "隆納·雷根",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "私隱",
+      "to": "隱私",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "耶加達",
+      "to": "雅加達",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "雅尔塔",
+      "to": "雅爾達",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "雅穆苏克雷",
+      "to": "雅穆索戈",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "僱主",
+      "to": "雇主",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "双字节",
+      "to": "雙位元組",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "莱特湾",
+      "to": "雷伊泰灣",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "雷诺阿",
+      "to": "雷諾瓦",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "电杆",
+      "to": "電桿",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "電綫杆",
+      "to": "電綫桿",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "电线杆",
+      "to": "電線桿",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "电脑程序",
+      "to": "電腦程式",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "电脑网络",
+      "to": "電腦網路",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "荷尔斯泰因",
+      "to": "霍爾斯坦",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "面包着",
+      "to": "面包著",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "朝鲜战争",
+      "to": "韓戰",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "馬哈迪·穆罕默德",
+      "to": "馬哈地·穆罕默德",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "马哈蒂尔·穆罕默德",
+      "to": "馬哈地·穆罕默德",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "马哈迪·莫哈末",
+      "to": "馬哈地·穆罕默德",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "馬拉維",
+      "to": "馬拉威",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "馬勒當拿",
+      "to": "馬拉度納",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "马拉多纳",
+      "to": "馬拉度納",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "馬斯特里赫特",
+      "to": "馬斯垂克",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "马耳他",
+      "to": "馬爾他",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "高清化",
+      "to": "高畫質化",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "高清电视",
+      "to": "高畫質電視",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "魯賓斯·巴里切羅",
+      "to": "魯本·巴瑞切羅",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "迈克尔",
+      "to": "麥可",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "麦克尔",
+      "to": "麥可",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "迈凯轮",
+      "to": "麥拿輪",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "粘膜",
+      "to": "黏膜",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "戴安娜",
+      "to": "黛安娜",
+      "category": "維基百科台灣詞庫"
+    },
+    {
+      "from": "狄安娜",
+      "to": "黛安娜",
+      "category": "維基百科台灣詞庫"
+    }
+  ]
+}
